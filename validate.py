@@ -68,8 +68,11 @@ for folder in guides:
 # TRT-7. Review copies are checked separately and must never be distributed.
 candidate = root / "specs/candidates/varroa-treatment"
 check(not (plugin / "skills" / candidate.name).exists(),
-      "TRT-7: treatment guide pending maintainer verification")
+      "TRT-7: treatment guide awaiting release checks")
 validate_guide(candidate, "1.1.0")
+products = candidate / "products.md"
+check(products.is_file() and not products.is_symlink(), products)
+check("(products.md)" in (candidate / "SKILL.md").read_text(), "missing product instructions link")
 
 for path in plugin.rglob("*"):
     check(not path.is_symlink() and (path.is_dir() or path in allowed), path)

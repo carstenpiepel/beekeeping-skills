@@ -11,20 +11,29 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CANDIDATE = ROOT / "specs/candidates/varroa-treatment/SKILL.md"
+PRODUCTS = CANDIDATE.with_name("products.md")
 REVIEW = ROOT / "specs/16-review.md"
 
 
 class TreatmentTests(unittest.TestCase):
     def test_comparison(self):
-        text = CANDIDATE.read_text()
+        text = CANDIDATE.read_text() + PRODUCTS.read_text()
         for phrase in ("79671-1", "87243-1", "daily maximum", "60°F", "105°F",
-                       "above 77°F", "restricted-entry interval of 48 hours", "14 days", "42 days", "56 days",
+                       "above 77°F", "48-hour restricted-entry interval for treated areas", "14 days", "42 days", "56 days",
                        "resistance", "honey flow", "needs confirmation", "actual removal"):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, text)
 
+    def test_apiguard_temperature_change(self):
+        text = PRODUCTS.read_text()
+        guidance = text.split("## Apiguard,")[1].split("## Apivar,")[0]
+        example = text.split("## Examples")[1].split("## Credit")[0]
+        for section in (guidance, example):
+            for term in ("77°F", "ventilation", "manufacturer", "mid-treatment", "[V]"):
+                self.assertIn(term, section)
+
     def test_calendar_examples(self):
-        text = CANDIDATE.read_text()
+        text = PRODUCTS.read_text()
         start = date(2026, 9, 1)
         for offset in (14, 42, 42 + 14, 56 + 14):
             day = start + timedelta(days=offset)
@@ -36,17 +45,32 @@ class TreatmentTests(unittest.TestCase):
         ids = re.findall(r"^\| (TRT-E?\d+) \|", spec, re.M)
         self.assertEqual(len(ids), 12)
         self.assertCountEqual(ids, re.findall(r"^\| (TRT-E?\d+) \|", review, re.M))
-        guide = CANDIDATE.read_text()
+        for guide in (CANDIDATE, PRODUCTS):
+            with self.subTest(guide=guide):
+                self.check_sources(guide.read_text())
+
+    def check_sources(self, guide):
         body, sources = guide.split("## Sources")
         keys = set(re.findall(r"\[([A-Z0-9]+)\]", body))
         self.assertEqual(keys, set(re.findall(r'^\[([A-Z0-9]+)\]: https://\S+ ".+\d{4}.+"$', sources, re.M)))
-        self.assertTrue({"EPA", "NC", "HB", "AG4", "AG5", "AP4", "AP5"} <= keys)
+        self.assertTrue({"NC", "AG4", "AP4", "AP5"} <= keys)
+
+    def test_full_guide(self):
+        entry = CANDIDATE.read_text()
+        self.assertIn("(products.md)", entry)
+        self.assertIn("withhold product advice", entry)
+        self.assertIn("(SKILL.md)", PRODUCTS.read_text())
+        self.assertLess(len(entry.encode()), 8192)
 
     def test_resistance_context(self):
         text = CANDIDATE.read_text()
-        for qualifier in ("NC State advises against Apivar", "varies among apiaries",
-                          "CheckMite+ (coumaphos)", "Apistan (tau-fluvalinate)",
-                          "susceptible mites may respond"):
+        for qualifier in ("NC State Extension currently recommends against using Apivar", "can still vary among apiaries",
+                          "every mite sampled from five commercial operations",
+                          "CheckMite+ (coumaphos)", "residues can accumulate in beeswax",
+                          "this skill recommends against its use",
+                          "tau-fluvalinate (Apistan) is widespread",
+                          "susceptible mite populations may still respond well",
+                          "does not recommend Apistan as a routine treatment option"):
             self.assertIn(qualifier, text)
 
     def test_premature_promotion_fails_even_with_matching_manifest_version(self):
@@ -65,6 +89,13 @@ class TreatmentTests(unittest.TestCase):
             self.assertNotEqual(result.returncode, 0)
             self.assertIn("TRT-7", result.stderr)
 
-    def test_pending_review_stays_outside_plugin(self):
-        self.assertIn("Pending", REVIEW.read_text())
+    def test_approved_interpretations_await_release_checks(self):
+        review = REVIEW.read_text()
+        rows = re.findall(r"^\| ((?:US|[GARMX])\d+) \| .*? \| Carsten · 2026-12-14 · Approved(?: as revised)? \|$", review, re.M)
+        expected = ["US1", "M1"] + [f"{key}{n}" for key, count in
+                    (("G", 11), ("A", 9), ("R", 3), ("X", 3)) for n in range(1, count + 1)]
+        self.assertCountEqual(rows, expected)
+        keys = re.findall(r"^\[([A-Z0-9]+)\]:", review, re.M)
+        self.assertEqual(len(keys), len(set(keys)))
+        self.assertEqual(set(keys), set(re.findall(r"\]\[([A-Z0-9]+)\]", review)))
         self.assertFalse((ROOT / "plugins/beekeeping/skills/varroa-treatment").exists())

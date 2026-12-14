@@ -11,11 +11,13 @@ metadata:
 
 # Varroa treatment choice and timing
 
-**Review copy. Human verification is pending. Do not recommend use from this draft.**
+**Review copy. Label currency and local registration must be rechecked before release. Do not recommend use from this draft.**
 
 ## When to use
 
 Compare options and timing from dated notes. Lead with the deciding constraint. Preserve established urgency. Ask for the missing fact most likely to change the answer. Assume no connected tools.
+
+Read [product instructions and examples](products.md) in full before comparing Apiguard or Apivar, including for timing questions. If the file is missing or incomplete, withhold product advice and ask for the complete guide. Keep both files together.
 
 ## Evidence
 
@@ -28,36 +30,35 @@ Compare options and timing from dated notes. Lead with the deciding constraint. 
 
 For each option say what **fits**, **conflicts** or **needs confirmation**. Distinguish label limits, local effectiveness and preferences. Never extrapolate a short forecast. Recheck before starting and before later applications.
 
+### Rotation across all miticides
+
+Review previous treatments and their active ingredients before recommending a new treatment. Where possible, rotate between miticides with different modes of action to reduce the risk of resistance developing. [EPA] [AP5]
+
+Changing brand names alone does not constitute effective rotation if the products use the same active ingredient. [AP5]
+
+Monitor mite levels following treatment to assess effectiveness. If resistance is suspected, consult the local extension specialist for guidance. [HB] [AP5]
+
 ### Resistance and residues
 
-NC State advises against Apivar (amitraz) for resistance and CheckMite+ (coumaphos) for wax residue concerns. Amitraz resistance varies among apiaries. Avoid diagnosing it from one count. Discuss rotation and local alternatives. [NC] [R] [AP5]
+NC State Extension currently recommends against using Apivar (amitraz) because of documented Varroa mite resistance and reduced treatment effectiveness. [NC]
 
-Exclude CheckMite+ and Apistan (tau-fluvalinate) from suggested options here. HBHC reports widespread Apistan resistance, though susceptible mites may respond. NC State advises rotation for Apistan. [HR] [NC]
+Amitraz resistance is a growing concern in US beekeeping. Research investigating the severe winter losses of 2024–2025 found resistance-associated genetic markers in every mite sampled from five commercial operations. [RL]
 
-### Apiguard, EPA 79671-1
+Treatment effectiveness can still vary among apiaries. Do not assume Apivar will provide adequate control. Verify effectiveness through post-treatment mite monitoring. [R] [RF] Favor suitable alternatives even when Apivar fits the treatment schedule. [NC]
 
-Only the 50 g thymol gel tray. Check each daily maximum. Avoid below 60°F, above 105°F or very low activity. Exactly 60°F and 105°F pass only those numeric exclusions. Severe spring cases call for above 60°F. Late summer after harvest with declining brood is preferred. Check weak-colony guidance. [AG4]
+CheckMite+ (coumaphos) is an organophosphate pesticide whose residues can accumulate in beeswax and harm bees at high concentrations. Widespread mite resistance has also been reported. Consistent with NC State Extension guidance, this skill recommends against its use. [NC] [HR]
 
-No honey flow. Remove surplus honey supers first. Check access and ≥¼ inch clearance. Replace the standard tray after two weeks. Leave until empty and remove when installing supers. Only above 77°F consider separate half-tray directions with residual gel removal, 1–2 week intervals for persistent mites and four applications maximum. [AG4] [AG5]
-
-Supers may return immediately after completion and product removal. Harvest requires sufficient surplus. NC State describes 60–100°F, ≥½ inch clearance and suggests waiting ten days before replacing supers. Prefer meeting both where practical in NC. [AG5] [NC]
-
-Observe the restricted-entry interval of 48 hours. Protected handlers only during application. Check eyewear, chemical-resistant gloves, long sleeves and pants, socks and shoes. [AG3] [AG4]
-
-### Apivar, EPA 87243-1
-
-For these amitraz strips, check threshold, frames-of-bees table, chamber cap, placement, bee contact, coveralls and chemical-resistant gloves. No numeric temperature window in these directions. Once per spring and once per fall at most (two per year). [AP4] [AP5]
-
-Remove after 42 days. Only if bees moved away, reposition for 14 more days. Never exceed 56 days or reuse. No honey supers during treatment. Allow two weeks from removal to honey flow and 14 days from actual removal to supers. This alone cannot date harvest. [AP4] [AP5]
+Resistance to tau-fluvalinate (Apistan) is widespread. Although susceptible mite populations may still respond well, treatment effectiveness cannot be assumed. Given the prevalence of resistance, this skill does not recommend Apistan as a routine treatment option. [HR] [NC]
 
 ### Follow-up
 
-Separate plans, actual application, confirmed completion or removal and later sampling. Ask about same-day order. Assess effectiveness after treatment. HBHC advises an alcohol wash if a quick post-treatment board shows more than a few mites. Invent no cutoff or fixed delay. Reassess concerning results and sampling quality promptly with local help. Never assume success or automatically repeat. [HB] [AP5]
+Separate plans, actual application, confirmed completion or removal and later sampling. Ask about same-day order.
 
-## Examples
+Verify treatment effectiveness through monitoring after treatment completion. Interpret results in the context of the sampling method, sample size and colony phase. [HB]
 
-- **September 1, NC.** Supers staying until a September 10 harvest exclude both starts. Reassess after harvest and super removal. Seek local alternatives now if urgent. [AG4] [AP4]
-- **Same start, supers off, flow over.** Replace standard tray September 15. A forecast ending September 3 leaves later days uncertain. Strip removal on October 13 (+42 days) puts supers no earlier than October 27. Conditional extension to October 27 moves that to November 10. Check flow separately. NC State still advises against Apivar. [AG5] [AP4] [AP5] [NC]
+A sticky board can provide a quick post-treatment check. If more than a few mites are observed, perform an alcohol wash to determine whether additional treatment is warranted. [HB]
+
+Do not assume treatment success or automatically repeat a treatment. Follow product-specific guidance when determining when to sample again. Invent no cutoff or fixed delay. Reassess concerning results and sampling quality promptly with local help. [HB] [AP5]
 
 ## Limits
 
@@ -69,7 +70,7 @@ Verify full directions including dose, method, protection, entry and disposal. R
 
 ## Sources
 
-Checked 2026-12-14 by Codex. Human review pending. Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
+Checked 2026-12-14 by Codex. Carsten approved the cited interpretations on 2026-12-14. Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
 
 [EPA]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives "EPA Varroa product list, accessed 2026, introduction and entries"
 [STATE]: https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/product-registration "NCDA, Product Registration, accessed 2026, introduction"
@@ -81,4 +82,6 @@ Checked 2026-12-14 by Codex. Human review pending. Recheck annually and when evi
 [NC]: https://content.ces.ncsu.edu/managing-varroa-mites-in-honey-bee-colonies "NC State Extension, Managing Varroa Mites in Honey Bee Colonies, 2025-12-19, Apiguard, Apivar, Apistan and Checkmite+"
 [HB]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=10 "HBHC, Tools for Varroa Management, 9th ed., June 2026, pp. 10–12"
 [HR]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=22 "HBHC, Tools for Varroa Management, 9th ed., June 2026, pp. 22–23, Apistan and CheckMite+"
+[RL]: https://doi.org/10.1371/journal.ppat.1013939 "Lamas et al., Viruses and vectors tied to honey bee colony losses, 2026, discussion, 39 mites"
+[RF]: https://doi.org/10.3389/frbee.2026.1886628 "Rawn et al., Laboratory amitraz resistance and field efficacy, 2026, results and discussion"
 [R]: https://doi.org/10.1371/journal.pone.0227264 "Rinkevich, Detection of amitraz resistance, 2020, abstract and results"
