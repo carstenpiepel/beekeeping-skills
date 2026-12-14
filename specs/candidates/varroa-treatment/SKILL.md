@@ -11,17 +11,18 @@ metadata:
 
 # Varroa treatment choice and timing
 
-**Review copy. Label currency and local registration must be rechecked before release. Do not recommend use from this draft.**
+**Draft. Withhold recommendations pending label and registration checks.**
 
-## When to use
+## Decision
 
-Lead with the best-supported treatment and start date for this colony when justified. Explain why it fits and what would change the choice. If options tie, explain the tradeoff. Preserve established urgency. Ask for the missing fact most likely to change the answer. Assume no connected tools.
+When justified, lead with a treatment and start date. Explain why, tradeoffs and what could change the choice. Preserve urgency. Ask for the key missing fact. Assume no tools.
 
-Read [product instructions and examples](products.md) in full before comparing Apiguard or Apivar, including for timing questions. If the file is missing or incomplete, withhold product advice and ask for the complete guide. Keep both files together.
+Read all [product instructions and examples](products.md) before comparing options or timing. If missing or incomplete, withhold product advice and request the full guide.
 
 ## Evidence
 
 - Separate planning from an assessed need. For “five mites”, ask when, method, bees sampled or days exposed, and colony phase. Use the monitoring guide if available. A count or month alone cannot establish urgency. [HB]
+- Examples assume Langstroth or equivalent. Confirm relevant dimensions and setup. NC guidance is regional. Never assume location.
 - Confirm country, state, current local registration, package, EPA number, formulation and method. Read the complete applicable label before use. Federal listing alone leaves state status open. Withhold advice on unresolved options and consult the regulator or registrant about conflicts. Outside the US seek local guidance. [EPA] [STATE] [AG3] [AP4]
 - Check strength, brood, activity, occupied frames per chamber, prior active ingredients and results. Compare start, return visits, forecast units and dates, flow, supers and harvest separately. [AG4] [AG5] [AP4] [AP5]
 - Order by observation date, including late entries. Clarify inconsistent units or reversed dates. If records, forecasts or rules change or disappear, retract affected conclusions and recalculate. Retain independent findings.

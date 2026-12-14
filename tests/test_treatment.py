@@ -60,7 +60,7 @@ class TreatmentTests(unittest.TestCase):
         self.assertIn("(products.md)", entry)
         self.assertIn("withhold product advice", entry)
         self.assertIn("(SKILL.md)", PRODUCTS.read_text())
-        self.assertLess(len(entry.encode()), 8192)
+        self.assertLess(len(entry.encode()), 8000)
 
     def test_resistance_context(self):
         text = CANDIDATE.read_text()
