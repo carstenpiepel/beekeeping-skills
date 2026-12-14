@@ -1,0 +1,8 @@
+{
+  "name": "beekeeping",
+  "version": "1.0.0",
+  "description": "Interpret colony observations with cited beekeeping guides.",
+  "author": {
+    "name": "Beekeeping Skills contributors"
+  }
+}

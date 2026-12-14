@@ -1,0 +1,37 @@
+# Beekeeping Skills
+
+Ask about an observation from a notebook, spreadsheet or inspection record. Each guide explains the evidence, its limits and where to check the original advice. No account or connection to a record system is needed.
+
+**Try it.** “On June 4 an alcohol wash found 5 mites in 300 bees. The colony was still growing. What would change if it had already peaked?”
+
+[Varroa monitoring](plugins/beekeeping/skills/varroa-monitoring/SKILL.md) covers bee samples, sticky boards and decisions about checking again. It compares US guidance with North Carolina recommendations. Tell your assistant where you keep bees and ask it to show the sources. Check local applicability before acting.
+
+## Choose one installation
+
+**Standalone.** Copy the entire `plugins/beekeeping/skills/varroa-monitoring` folder into your client's skills directory. Keep the notices with the guide. Start a fresh chat and select the skill. Replace that folder to update it or remove it to uninstall.
+
+**Codex.** Register the marketplace and install the plugin.
+
+```sh
+codex plugin marketplace add carstenpiepel/beekeeping-skills
+codex plugin add beekeeping@beekeeping-skills
+codex plugin list --json
+```
+
+In a new chat, start the question with `$beekeeping:varroa-monitoring`. To update, run `codex plugin marketplace upgrade beekeeping-skills` and reinstall the plugin. To uninstall, use `codex plugin remove beekeeping@beekeeping-skills` then `codex plugin marketplace remove beekeeping-skills`.
+
+**Claude Code.** Register the same collection.
+
+```sh
+claude plugin marketplace add carstenpiepel/beekeeping-skills
+claude plugin install beekeeping@beekeeping-skills
+claude plugin details beekeeping
+```
+
+Start a new session and enter `/beekeeping:varroa-monitoring` followed by your question. Update with `claude plugin marketplace update beekeeping-skills` and `claude plugin update beekeeping@beekeeping-skills`. Uninstall with `claude plugin uninstall beekeeping@beekeeping-skills` and `claude plugin marketplace remove beekeeping-skills`.
+
+## Check your version
+
+The last command in each installation block reports the installed plugin version. A copied guide lists its version at the top of SKILL.md. Compare with the [changelog](CHANGELOG.md). The source check date describes the evidence review, independent of package updates.
+
+See [contributing](CONTRIBUTING.md) for review and corrections. Original guides and examples use [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt). Software uses [MIT](LICENSES/MIT.txt). See [license scope](LICENSE).

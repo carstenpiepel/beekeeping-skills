@@ -1,0 +1,15 @@
+# Contributing
+
+Use synthetic examples. Keep personal records, locations and private configuration out of issues and commits. Submit original work you can share under the [applicable license](LICENSE). Include attribution and identify modifications. Link to primary publications and write in your own words.
+
+## Review a change
+
+1. Describe the decision, audience and region. Provide contrasting examples plus a case with missing data. Explain what would change the advice.
+2. For each biological change, record who checked it, when, the exact edition, page or section, units, methods, thresholds and exceptions. Cite on the claim line. Preserve disagreement. Check product rules against current local registered labels. Review Varroa guidance yearly and when sources change. Packaging changes alone never advance the check date.
+3. Keep the guide self-contained and the plugin free of hooks and scripts. Use one double-quoted string per field in the existing frontmatter layout. Update both manifests, guide versions, attribution links and changelog together.
+4. From a clean checkout, install PyYAML in a virtual environment and run `python validate.py`, `claude plugin validate --strict .` and `claude plugin validate --strict plugins/beekeeping`. Follow the README with the absolute checkout path in place of the GitHub repository in each marketplace add command. Record client versions, discovery and invocation results. Compare a wash of 5 in 300 during growth and peak, a board with 180 over three days, and a count with no method or denominator.
+5. The maintainer reviews content, provenance, examples, distribution files and test results before release. Publish a new vMAJOR.MINOR.PATCH tag and record its full commit in release notes. Never move a released tag.
+
+## Corrections
+
+For a potentially harmful error, flag the affected version and evidence immediately. Withdraw the guide from the current collection, post a warning in the README and release notes, and issue a reviewed correction under a new version. Tell users to update or remove affected copies. Installed or copied files cannot be recalled.

@@ -1,0 +1,16 @@
+{
+  "name": "beekeeping-skills",
+  "owner": {
+    "name": "Beekeeping Skills contributors"
+  },
+  "plugins": [
+    {
+      "name": "beekeeping",
+      "source": "./plugins/beekeeping",
+      "description": "Interpret colony observations with cited beekeeping guides."
+    }
+  ],
+  "metadata": {
+    "description": "Source-checked guides for interpreting honey bee colony observations."
+  }
+}
