@@ -1,7 +1,7 @@
 # 16. Varroa treatment choice and timing
 
-- Status — Draft
-- Approval — Pending
+- Status — Approved
+- Approval — [PR #2](https://github.com/carstenpiepel/beekeeping-skills/pull/2), 2026-12-14. [Implementation review](16-review.md) pending.
 - Subject slug — `varroa-treatment`
 - Region and audience — US beekeepers, with North Carolina examples
 
