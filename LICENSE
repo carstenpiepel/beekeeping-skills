@@ -1,8 +1,10 @@
-Original guide text and examples in plugins/beekeeping/skills/ are licensed
+Original guides and examples in plugins/beekeeping/skills/, contributor guides
+in AGENTS.md, CONTRIBUTING.md and .agents/skills/*/SKILL.md, and original
+specifications and templates in specs/ are licensed
 under Creative Commons Attribution-ShareAlike 4.0 International.
 See LICENSES/CC-BY-SA-4.0.txt and https://creativecommons.org/licenses/by-sa/4.0/.
 
-Packaging and validation software, including plugin and marketplace metadata,
-is licensed under the MIT License. See LICENSES/MIT.txt.
+Packaging and validation software, including plugin, marketplace and skill
+interface metadata, is licensed under the MIT License. See LICENSES/MIT.txt.
 
 Third-party publications remain under their respective terms.
