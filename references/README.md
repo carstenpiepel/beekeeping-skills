@@ -1,6 +1,6 @@
 # Beekeeping research library
 
-Start with [Honey bee development](honey-bee-development.md) for egg-to-adult timing and the distinction between hatching and emergence.
+Start with [Honey bee development](honey-bee-development.md) for egg-to-adult timing and the distinction between hatching and emergence. For mite entry, reproduction and dispersal, see [Varroa timing relative to brood capping](honey-bee-development.md#varroa-timing-relative-to-brood-capping).
 
 ## University programs
 

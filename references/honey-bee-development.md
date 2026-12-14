@@ -8,6 +8,18 @@ Count from the day the egg was laid (day 0) to the day the adult emerges from it
 | Worker | About 21 days [VT] [UF2] | Around June 22 |
 | Drone | About 24 days [VT] [UF2] | Around June 25 |
 
+## Varroa timing relative to brood capping
+
+Use the moment the bees seal an individual cell as day zero for the mite timeline. The bee development table above starts at egg laying. [VR]
+
+| Relative to capping | What happens |
+| --- | --- |
+| Before capping | An adult female mite leaves an adult bee and enters a cell with an older larva. The opportunity for entry can begin roughly 15–20 hours before worker cells are sealed and 40–50 hours before drone cells are sealed. Actual entry times vary. [VR] |
+| After capping | The first egg usually develops into a male. Huang gives about 60 hours after capping in Figure 1 and 70 hours in the text. Subsequent eggs typically develop into females and follow at roughly 30-hour intervals. [VH] [VR] |
+| At bee emergence | Mating occurs inside the cell. The mother and mature daughters can leave with the emerging bee and disperse on adult bees. The longer capped period in drone brood gives more daughters time to mature. [VR] [VH] |
+
+For an inspection, ask whether the beekeeper saw older open larvae, capped worker brood or capped drone brood. A colony with no eggs today may still have capped cells containing reproducing mites. Use observed brood stages to assess treatment fit. The mite timeline alone cannot establish a dosing interval or prove a colony is broodless.
+
 ## How much variation should I allow?
 
 Virginia Tech and the Florida 4-H book give 16 days for queens. UF/IFAS also publishes a typical range of 15–16 days. The worker and drone values above are approximate. The cited summaries do not establish earliest or latest emergence for either. [VT] [UF] [UF2]
@@ -31,6 +43,8 @@ The typical 15–16 days include the egg and larval stages that have already pas
 
 Codex checked the original publications on 2026-12-14. This was an AI-assisted review.
 
+- [VR] Taylor Danielle Reams, [Examining the Factors Influencing Varroa destructor Host Selection of Apis mellifera Larvae](https://libres.uncg.edu/ir/uncg/f/Reams_uncg_0154M_12527.pdf#page=15), UNC Greensboro, 2018, printed pp. 4–6, cell invasion, mating and emergence.
+- [VH] Zachary Huang, [Varroa Mite Reproductive Biology](https://bees.msu.edu/wp-content/uploads/2012/10/ABJ_Oct_2012_981-985_Huang.pdf#page=1), American Bee Journal, October 2012, pp. 981–982, Figure 1 and accompanying description. The estimates above preserve the difference between the figure and text.
 - [GU] University of Guelph Honey Bee Research Centre, [Stages of Bee Growth](https://hbrc.ca/stages-of-bee-growth/), undated, Larva through Adult.
 - [UF2] Mortensen, Schmehl and Ellis, [European Honey Bee](https://edis.ifas.ufl.edu/publication/IN1005/pdf#page=2), UF/IFAS EENY568, revised November 2024, p. 2, paragraph on complete metamorphosis.
 - [EQ] Tofilski and Czekońska, [Emergency queen rearing in honeybee colonies with brood of known age](https://doi.org/10.1051/apido:2004014), Apidologie 35 (2004), abstract and section 3.4, figure 2D.
