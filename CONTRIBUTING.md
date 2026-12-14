@@ -4,6 +4,12 @@ Use synthetic examples. Keep personal records, locations and private configurati
 
 For new guides and changed decision rules, start with the [spec workflow](specs/README.md). Use the [source verification checklist](.agents/skills/verify-beekeeping-sources/SKILL.md) for factual reviews. Both are readable without installing any tools.
 
+## Scope and shared references
+
+The [current scope](README.md#beekeeping-approach) is conventional beekeeping and animal husbandry, including active Varroa management and feeding when needed. Explain which observations inform an intervention and what remains uncertain.
+
+Use [Honey bee development](references/honey-bee-development.md) to cross-check brood timelines in examples. Use the [research library](references/README.md) to find university resources and check the regional context. Verify biological claims against the cited publications. When a shared fact changes, review affected guides and examples together. Include the evidence each standalone guide needs in the guide itself.
+
 ## Review a change
 
 1. Describe the decision, audience and region. Provide contrasting examples plus a case with missing data. Explain what would change the advice.
