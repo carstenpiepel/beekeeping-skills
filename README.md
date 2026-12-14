@@ -6,6 +6,12 @@ Ask about an observation from a notebook, spreadsheet or inspection record. Each
 
 [Varroa monitoring](plugins/beekeeping/skills/varroa-monitoring/SKILL.md) covers bee samples, sticky boards and decisions about checking again. It compares US guidance with North Carolina recommendations. Tell your assistant where you keep bees and ask it to show the sources. Check local applicability before acting.
 
+## Beekeeping approach
+
+For now, these skills cover conventional beekeeping and animal husbandry. We assume the beekeeper actively monitors and manages Varroa and feeds colonies when needed. The current release covers Varroa monitoring. Feeding guidance is planned.
+
+For a quick refresher, see [Honey bee development](references/honey-bee-development.md). It explains how to count from egg laying to adult emergence for workers, drones and queens. The [research library](references/README.md) also links to the University of Guelph and University of Florida beekeeping programs. These resources live in the repository, outside the installed plugin.
+
 ## Choose one installation
 
 **Standalone.** Copy the entire `plugins/beekeeping/skills/varroa-monitoring` folder into your client's skills directory. Keep the notices with the guide. Start a fresh chat and select the skill. Replace that folder to update it or remove it to uninstall.
