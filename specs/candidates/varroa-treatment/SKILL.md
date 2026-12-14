@@ -1,6 +1,6 @@
 ---
 name: "varroa-treatment"
-description: "Compare US Varroa treatment options against a colony’s observations, forecast, honey supers and harvest plans. Check timing, constraints and follow-up."
+description: "Help US hobbyists and sideline beekeepers choose a Varroa treatment and start date for an individual colony. Check the forecast, honey supers, harvest, return visits and follow-up."
 license: "CC-BY-SA-4.0"
 metadata:
   title: "Varroa treatment choice and timing"
@@ -15,7 +15,7 @@ metadata:
 
 ## When to use
 
-Compare options and timing from dated notes. Lead with the deciding constraint. Preserve established urgency. Ask for the missing fact most likely to change the answer. Assume no connected tools.
+Lead with the best-supported treatment and start date for this colony when justified. Explain why it fits and what would change the choice. If options tie, explain the tradeoff. Preserve established urgency. Ask for the missing fact most likely to change the answer. Assume no connected tools.
 
 Read [product instructions and examples](products.md) in full before comparing Apiguard or Apivar, including for timing questions. If the file is missing or incomplete, withhold product advice and ask for the complete guide. Keep both files together.
 

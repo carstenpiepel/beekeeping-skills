@@ -1,6 +1,6 @@
 # Spec 16 · Publication hold
 
-[Read the candidate](candidates/varroa-treatment/SKILL.md) alongside the [approved requirements](16-varroa-treatment.md). The candidate is outside the released plugin. Carsten approved all 28 interpretations, including the [product instructions and examples](candidates/varroa-treatment/products.md). Release still requires a current label and registration check. Version 1.1.0 is proposed.
+[Read the candidate](candidates/varroa-treatment/SKILL.md) alongside the [approved requirements](16-varroa-treatment.md). The candidate is outside the released plugin. Carsten approved the initial 28 interpretations, including the [product instructions and examples](candidates/varroa-treatment/products.md). Release still requires a current label and registration check. Version 1.1.0 is proposed.
 
 ## Maintainer checklist
 
@@ -41,9 +41,17 @@ Codex assisted with source checks and recorded Carsten’s decisions on 2026-12-
 | X2 | September 1 start, standard tray replacement September 15. A forecast through September 3 leaves later conditions uncertain. Consider the anticipated temperature trend when selecting the initial dosing regimen. If temperatures are expected to exceed 77°F, account for the labeled reduced-dose option when planning treatment. If temperatures rise unexpectedly during treatment, maintain adequate ventilation, monitor colony behavior and reassess the next application. The label does not provide explicit instructions for transitioning between dosing regimens mid-treatment. Consult the manufacturer before improvising an adjustment. | G2 and G6, [temperature][G4], [schedule][G5], [Vita FAQ 14–15][V] | Carsten · 2026-12-14 · Approved as revised |
 | X3 | September 1 start. Remove October 13, or October 27 only if the cluster moved away and strips were repositioned. Earliest supers October 27 or November 10 respectively, 14 days after actual removal. Check honey flow separately. NC State advises against Apivar. | A6 and A7, [timing][A4], [withholding][A5], [NC State][C] | Carsten · 2026-12-14 · Approved |
 
+## Formic Pro review
+
+Review one item at a time. The initial approvals do not extend to this product. Keep it out of treatment recommendations until the applicable label, state registration, directions, restrictions, safety and examples have been verified and approved. Review oxalic acid formulations separately afterward.
+
+| ID | Proposed interpretation and limits | Original passage | Human decision |
+| --- | --- | --- | --- |
+| F1 | US Formic Pro contains 42.25% formic acid, EPA Reg. No. 75710-3. Mite-Away Quick Strips is a separate product (75710-2). Do not transfer directions between them. | [EPA product table](https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives#:~:text=75710-2), [EPA amendment letter, January 30, 2023, p. 1](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=1), [NOD US label, p. 1, active ingredient and registration](https://nodglobal.com/wp-content/uploads/2023/08/Formic-Pro-US-Label-Set.pdf#page=1). Codex, 2026-12-14, supported for identity only. | Pending |
+
 ## Evidence gaps and release steps
 
-VarroxSan 94413-3 was excluded. The NC search showed a federal restriction flag that I could not reconcile with the [March 2026 label][VS]. Seek regulator clarification before considering it. Formic Pro, HopGuard 3, Api Life Var, Thymovar, Norroa and oxalic acid dribble or vapor products lack a complete paired label and local review here. No conclusion about their suitability follows from omission.
+VarroxSan 94413-3 was excluded. The NC search showed a federal restriction flag that I could not reconcile with the [March 2026 label][VS]. Seek regulator clarification before considering it. HopGuard 3, Api Life Var, Thymovar, Norroa and oxalic acid dribble or vapor products lack a complete paired label and local review here. No conclusion about their suitability follows from omission.
 
 Before promotion, hold if fewer than two verified options remain. Recheck any revised labels and state records. Move the entire approved guide folder into the plugin, replace the review banner and branch credit with the approved release attribution, update both manifests, guide versions, attribution links, README and changelog together, and replace the pending-state validator and test with an approved-package check. Follow [release checks](../CONTRIBUTING.md). A merge of this review copy alone does not deliver a new skill. Run `python validate.py` and `python -B -m unittest discover -s tests` to check the release and candidate separately.
 

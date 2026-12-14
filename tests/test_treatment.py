@@ -89,9 +89,11 @@ class TreatmentTests(unittest.TestCase):
             self.assertNotEqual(result.returncode, 0)
             self.assertIn("TRT-7", result.stderr)
 
-    def test_approved_interpretations_await_release_checks(self):
+    def test_initial_approvals_await_release_checks(self):
         review = REVIEW.read_text()
-        rows = re.findall(r"^\| ((?:US|[GARMX])\d+) \| .*? \| Carsten · 2026-12-14 · Approved(?: as revised)? \|$", review, re.M)
+        initial, expansion = review.split("## Formic Pro review")
+        self.assertIn("| F1 |", expansion)
+        rows = re.findall(r"^\| ((?:US|[GARMX])\d+) \| .*? \| Carsten · 2026-12-14 · Approved(?: as revised)? \|$", initial, re.M)
         expected = ["US1", "M1"] + [f"{key}{n}" for key, count in
                     (("G", 11), ("A", 9), ("R", 3), ("X", 3)) for n in range(1, count + 1)]
         self.assertCountEqual(rows, expected)

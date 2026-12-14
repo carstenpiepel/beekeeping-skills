@@ -1,15 +1,15 @@
 # 16. Varroa treatment choice and timing
 
 - Status — Approved
-- Approval — [PR #2](https://github.com/carstenpiepel/beekeeping-skills/pull/2), 2026-12-14. [Implementation review](16-review.md) complete for the cited editions. Release checks remain open.
+- Approval — [PR #2](https://github.com/carstenpiepel/beekeeping-skills/pull/2), 2026-12-14. Initial [implementation review](16-review.md) complete for Apiguard and Apivar. Formic Pro review in progress. Release checks remain open.
 - Subject slug — `varroa-treatment`
-- Region and audience — US beekeepers, with North Carolina examples
+- Region and audience — US hobbyists and small-scale sideline beekeepers, with North Carolina examples
 
 ## Decision
 
-“My latest wash calls for action. I have honey supers on and a harvest planned. Which options fit, what could change that answer, and when should I check again?”
+“My latest wash calls for action. Given this colony, the forecast, my harvest plans and when I can get back, which treatment should I choose, when should I start, and how will I know it worked?”
 
-Help the beekeeper compare a short list against dated observations and the applicable product labels. A useful answer can rule out one option, describe a conditional alternative and ask for the one detail that could settle the decision. It may favor one of several supported choices if it explains the tradeoff. Keep this guide usable with paper notes alone.
+Lead with the best-supported choice and timing when the evidence distinguishes one. Explain which observation or constraint drives that choice. Compare feasible alternatives against dated observations and the applicable product labels. A useful answer can rule out one option, describe a conditional alternative and ask for the one detail that could settle the decision. It may favor one of several supported choices if it explains the tradeoff. Keep this guide usable with paper notes alone.
 
 ## Evidence
 
@@ -21,6 +21,8 @@ Codex performed this AI-assisted scope review on 2026-12-13. The findings below 
 | Federal listings leave a state check outstanding | Same EPA introduction and [NC Department of Agriculture, Pesticide Product Registration](https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/product-registration), opening paragraphs | Supported. North Carolina reviews registrations for sale. The agency overview does not establish any particular product's current status. |
 | Super restrictions can depend on the precise method | [VarroxSan, EPA 94413-3, March 17, 2026](https://www3.epa.gov/pesticides/chem_search/ppls/094413-00003-20260317.pdf#page=5), PDF p. 5, Directions for Use | Supported for the wording of this dated label. Its super provision names the extended-release method. Applicability to a particular package and location remains unverified. |
 | Assess control after treatment | [Honey Bee Health Coalition, Tools for Varroa Management, ninth edition, June 2026, August upload](https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=11), p. 11, Sampling recommendations | Supported. Sample to assess effectiveness. This passage alone establishes no universal number of days to wait. |
+
+Prioritize Formic Pro next, then review oxalic acid products separately by formulation and method. Focus on individual colonies and exclude bulk dispensing. Keep each addition outside the decision guide until its supporting rows are approved.
 
 Review candidates include Apivar, Apiguard, Formic Pro, VarroxSan, HopGuard 3, Api Life Var, Thymovar, Norroa and registered oxalic acid products for dribble or vapor use. Treat these as research leads. Verify the precise formulation behind each trade name. Leave unresolved candidates out of the published comparison and record the reason in the implementation PR.
 

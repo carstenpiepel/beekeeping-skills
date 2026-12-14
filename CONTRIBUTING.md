@@ -8,6 +8,10 @@ For new guides and changed decision rules, start with the [spec workflow](specs/
 
 The [current scope](README.md#beekeeping-approach) is conventional beekeeping and animal husbandry, including active Varroa management and feeding when needed. Explain which observations inform an intervention and what remains uncertain.
 
+Design for hobbyists and sideline beekeepers managing individual colonies. Favor practical package sizes and account for the beekeeper’s ability to return. Exclude bulk dispensing and large-scale treatment workflows. For example, cover Apiguard ready-to-use trays and exclude bulk tubs from treatment choices. Mention an excluded formulation only when needed to prevent a mix-up.
+
+For treatment selection, start with the best-supported choice and timing for the colony. Explain the deciding constraint, a viable alternative if one exists, and how to check the outcome. If options are equally suitable, explain the tradeoff. If a critical fact is missing, ask for it. If nothing fits, explain the conflict and preserve any urgency.
+
 Use [Honey bee development](references/honey-bee-development.md) to cross-check brood timelines in examples. Use the [research library](references/README.md) to find university resources and check the regional context. Verify biological claims against the cited publications. When a shared fact changes, review affected guides and examples together. Include the evidence each standalone guide needs in the guide itself.
 
 ## Review a change
