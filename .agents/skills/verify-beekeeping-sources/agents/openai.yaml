@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Beekeeping Sources"
+  short_description: "Check guide claims against cited passages and labels"
+  default_prompt: "Use $verify-beekeeping-sources to review the changed claims and report evidence gaps."

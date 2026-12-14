@@ -2,6 +2,8 @@
 
 Use synthetic examples. Keep personal records, locations and private configuration out of issues and commits. Submit original work you can share under the [applicable license](LICENSE). Include attribution and identify modifications. Link to primary publications and write in your own words.
 
+For new guides and changed decision rules, start with the [spec workflow](specs/README.md). Use the [source verification checklist](.agents/skills/verify-beekeeping-sources/SKILL.md) for factual reviews. Both are readable without installing any tools.
+
 ## Review a change
 
 1. Describe the decision, audience and region. Provide contrasting examples plus a case with missing data. Explain what would change the advice.
