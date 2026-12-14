@@ -52,6 +52,16 @@ Verify dose, method, protective equipment and restrictions in the cited directio
 
 Distinguish a proposed start, actual treatment, confirmed completion or removal and a later effectiveness check. Suggest a sampling method and a follow-up window only to the extent supported by cited guidance. Name the event anchoring any interval. Explain what to do if results remain concerning, including reassessing the evidence and seeking local advice. Never infer success from completion alone.
 
+### TRT-7. Require human verification before publication
+
+In the implementation PR, prepare a checklist with one row per pesticide rule, including safety and jurisdictional claims and any implied by examples. Link directly to the source passage for each proposed interpretation. Include the applicable state evidence and make any gaps visible.
+
+| Rule and proposed wording | Product, formulation, registration and jurisdiction | Label date, direct link, page or section and local evidence | Conditions, exceptions and safety limits | Human reviewer, date and decision |
+| --- | --- | --- | --- | --- |
+| One claim per row | | | | Pending |
+
+The maintainer must personally check the original sources and explicitly approve each included interpretation before publication. Keep automated findings separate. An AI review, a passing test or approval of this proposal cannot supply human sign-off. Omit pending or rejected claims and dependent recommendations. Reopen affected rows when evidence, applicability or meaning changes. If fewer than two verified options remain, hold the guide for scope review. At use time TRT-2 still applies.
+
 ## Edge cases
 
 - **TRT-E1.** Order late entries by observation date. If a same-day sample could precede removal, ask about the sequence before calling it a follow-up.
@@ -71,10 +81,12 @@ Use fictional A and B for logic checks. Assume all unmentioned conditions pass. 
 | TRT-4 | May 4 start, forecast through May 5 | B still needs May 6 | Suggest when to refresh | Declare the full window clear |
 | TRT-5 | May 5, retailer suggests half a course | Refer to applicable directions | Compare alternatives | Endorse an unsupported adjustment |
 | TRT-6 | June 1 planned removal, no confirmation | Ask what happened before dating follow-up | Conditional plan | Assert success |
+| TRT-7 | June 3, two options, one depends on an AI-only safety check | Withhold that option and hold publication | Obtain human verification | Count a bot review as approval |
+| TRT-7 | June 4, approved rule now relies on a revised label | Reopen affected rows before reuse | Remove dependent advice | Carry over approval automatically |
 | TRT-E1 | June 3 entry for May 31 wash, June 1 removal | Identify pre-removal sample | Ask for later count | Count by entry date |
 | TRT-E2 | June 4 start, June 3 end | Clarify dates | Retain independent findings | Silently swap dates |
 | TRT-E3 | June 5, supers reported absent, then corrected to present throughout | Retract A, reassess B | Ask about harvest plans | Retain initial recommendation |
 
 ## Out of scope and open decisions
 
-No automated treatment orders, weather service, record integration, dose calculator or worldwide product catalog. Approval covers the decision process and candidate scope. The implementation PR must identify the verified subset and demonstrate at least two comparable options before release. If evidence cannot support that minimum, return the scope for review.
+The first version covers mainstream integrated pest management. Preference setup and alternative management frameworks are deferred. No automated treatment orders, weather service, record integration, dose calculator or worldwide product catalog. Approval covers the decision process and candidate scope. The implementation PR must identify the verified subset and demonstrate at least two comparable options before release. If evidence cannot support that minimum, return the scope for review.
