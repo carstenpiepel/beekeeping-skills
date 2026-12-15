@@ -84,6 +84,22 @@ class TreatmentTests(unittest.TestCase):
             self.assertIn(term, example)
         self.assertRegex(REVIEW.read_text(), r"(?m)^\| F23 \| .* · Approved \|$")
 
+    def test_api_bioxal_formulations(self):
+        approved = set(re.findall(r"^\| (O\d+) \| .* · Approved.*$", REVIEW.read_text(), re.M))
+        self.assertTrue({f"O{i}" for i in range(1, 27)} <= approved)
+        section = PRODUCTS.read_text().split("## Api-Bioxal decision")[1].split("## Apiguard")[0]
+        common, methods = section.split("### Powder, EPA 73291-2")
+        powder, rtu = methods.split("### RTU, EPA 73291-3")
+        for term in ("capped brood", "monitoring", "rotation", "local Extension", "honey supers"):
+            self.assertIn(term, common)
+        for term in ("50 mL per colony", "4.0 g per brood chamber", "72 hours",
+                     "at least two hours", "acid gas", "3 mL per 1,000 bees"):
+            self.assertIn(term, powder)
+        for term in ("5 mL per occupied", "premixed", "does not list a respirator"):
+            self.assertIn(term, rtu)
+        self.assertNotIn("4.0 g", rtu)
+        self.assertNotIn("7 to 10 days", section)
+
     def test_calendar_examples(self):
         text = PRODUCTS.read_text()
         start = date(2026, 9, 1)
