@@ -66,6 +66,15 @@ class TreatmentTests(unittest.TestCase):
                      "frame top bars", "lower brood chamber"):
             self.assertIn(term, common)
 
+    def test_formic_pro_timing_limits_in_bundled_guide(self):
+        lines = PRODUCTS.read_text().splitlines()
+        harvest = next(line for line in lines if line.startswith("NOD harvest guidance."))
+        repeat = next(line for line in lines if line.startswith("Allow at least one month"))
+        for term in ("second strip was delayed", "confirm actual completion", "original day 20"):
+            self.assertIn(term, harvest)
+        for term in ("start or end", "Do not give an exact restart date", "[FO]"):
+            self.assertIn(term, repeat)
+
     def test_formic_pro_return_visit(self):
         example = next(line for line in PRODUCTS.read_text().splitlines()
                        if line.startswith("- **Formic Pro, June 1, NC.**"))

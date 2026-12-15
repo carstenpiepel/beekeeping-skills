@@ -96,9 +96,9 @@ For the 20-day treatment, use one strip at a time. On day 0, lay one strip acros
 
 For either Formic Pro regimen, honey supers may be on the hive during treatment. At application, add a honey super with frames if a strong colony needs room to expand or if a honey flow is expected. Queen excluders may remain in place. [FP]
 
-NOD harvest guidance. Leave honey supers in place during treatment. Honey may be harvested immediately after treatment is complete. [FG]
+NOD harvest guidance. Leave honey supers in place during treatment. Honey may be harvested immediately after treatment is complete. If the second strip was delayed, confirm actual completion before advising harvest. The original day 20 alone cannot establish completion. [FP] [FG]
 
-Allow at least one month between separate Formic Pro treatments, regardless of the regimen selected. The second strip in the 20-day regimen is part of the same treatment. [FO]
+Allow at least one month between separate Formic Pro treatments, regardless of the regimen selected. The second strip in the 20-day regimen is part of the same treatment. The cited NOD application instructions do not specify whether to count the month from the start or end of the previous treatment. Do not give an exact restart date until the applicable label or NOD clarifies which date to use. [FO]
 
 Do not use Formic Pro concurrently with any other miticide, regardless of the treatment regimen selected. [FP]
 
