@@ -100,6 +100,15 @@ class TreatmentTests(unittest.TestCase):
         self.assertNotIn("4.0 g", rtu)
         self.assertNotIn("7 to 10 days", section)
 
+    def test_package_installation_today(self):
+        examples = PRODUCTS.read_text().split("## Examples")[1].split("## Credit")[0]
+        example = next(line for line in examples.splitlines()
+                       if line.startswith("- **Installing a broodless package today.**"))
+        for term in ("supplier", "monitoring", "Rule out", "72 hours", "after installation",
+                     "before brood is capped", "[OP5]", "[OP6]"):
+            self.assertIn(term, example)
+        self.assertRegex(REVIEW.read_text(), r"(?m)^\| O27 \| .* · Approved \|$")
+
     def test_calendar_examples(self):
         text = PRODUCTS.read_text()
         start = date(2026, 9, 1)

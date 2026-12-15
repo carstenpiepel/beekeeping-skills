@@ -140,6 +140,8 @@ Spent strips can remain after treatment ends. [FP]
 
 ## Examples
 
+- **Installing a broodless package today.** Ask what the supplier applied, when, and what mite monitoring shows. Rule out spraying the package with Api-Bioxal today because the bees must be held for 72 hours afterward. If monitoring indicates treatment is needed and all other conditions are met, consider an in-hive Api-Bioxal dribble after installation, before brood is capped. [OP5] [OP6]
+
 - **Formic Pro, June 1, NC.** Treatment is warranted, substantial capped brood is present and honey supers will stay on. You cannot return June 11. If all other conditions are met, favor the 14-day regimen. It targets mites under cappings and fits your schedule. The 20-day regimen requires a strip change on June 11. The weather exception does not cover scheduling conflicts. [FP] [FO]
 - **September 1, NC. Harvest planned for September 10.** Neither Apiguard nor Apivar can be started on September 1 while surplus honey supers remain on the hive. Reassess treatment options after harvest and super removal. If mite levels warrant immediate intervention, seek suitable alternatives promptly rather than waiting until September 10. [AG4] [AP5]
 - **Apiguard, September 1, supers off, flow over.** The standard 50 g schedule puts tray replacement on September 15. A forecast through September 3 leaves later temperatures uncertain. Check the trend before starting and consider the reduced-dose option if temperatures are expected to exceed 77°F. If heat arrives unexpectedly, maintain ventilation, watch the colony and reassess before the next application. Ask the manufacturer before changing regimens mid-treatment. [AG4] [AG5] [V]
