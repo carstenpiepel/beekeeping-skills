@@ -46,7 +46,7 @@ On 2026-12-14 Carsten approved keeping detailed safety checks in this record. Ro
 
 ## Formic Pro review
 
-F1–F22 cover the cited editions. The candidate includes the decision rules. F21 and F22 remain here for safety verification. F23 is a proposed example only.
+F1–F22 cover the cited editions. The candidate includes the decision rules. F21 and F22 remain here for safety verification. F23 records the approved scheduling example.
 
 For independent review, compare the Formic Pro section of products.md with F1–F22. Check the direct label PDF and the manufacturer’s text leaflet linked in the rows. Report missing access separately from a contradiction. Record the URL and failure if available. A dated NPIRS lookup, current registration and client delivery are separate checks. No automated check can approve release.
 
@@ -74,9 +74,15 @@ For independent review, compare the Formic Pro section of products.md with F1–
 | F20 | Spent Formic Pro strips may remain in the hive after treatment is complete. When you remove them, compost them if local regulations allow it. Follow all applicable disposal rules. Under the 20-day regimen, you still need to remove the first strip when replacing it with the second. | [EPA label, PDF p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9) and [NOD US leaflet, p. 2](https://nodglobal.com/wp-content/uploads/2024/07/US-FP-PL-011.pdf#page=2), Post Application and Option Two. Codex, 2026-12-14, supported. Applies only to spent strips. | Carsten · 2026-12-14 · Approved |
 | F21 | Everyone applying or handling Formic Pro must wear coveralls over a long-sleeved shirt and long pants, socks and shoes, acid-resistant gloves made of PVC, neoprene or nitrile, and protective eyewear. Only handlers wearing the required protective equipment may be in the area during application. | [EPA label, PDF p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9) and [NOD US leaflet, p. 2](https://nodglobal.com/wp-content/uploads/2024/07/US-FP-PL-011.pdf#page=2), Handler Personal Protective Equipment and Directions for Use. Codex, 2026-12-14, supported. | Carsten · 2026-12-14 · Approved |
 | F22 | Formic Pro is corrosive and harmful if inhaled. Avoid breathing the vapor. Use outdoors only, stand upwind and keep water available for skin or eye exposure. Open the container carefully, especially in warm weather. | [EPA label, PDF p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9) and [NOD US leaflet, p. 2](https://nodglobal.com/wp-content/uploads/2024/07/US-FP-PL-011.pdf#page=2), Hazardous to Humans and Domestic Animals and User Safety Recommendations. Codex, 2026-12-14, supported. | Carsten · 2026-12-14 · Approved |
-| F23 | On June 1, a colony needs treatment, has substantial capped brood and will keep its honey supers on. The beekeeper cannot return June 11. Assuming all other conditions are met, favor the 14-day option. The 20-day option needs a day-10 strip change. The weather exception does not cover scheduling conflicts. | F8–F11. June 1 plus 10 days is June 11. Synthetic scenario, pending review. | Pending |
+| F23 | On June 1 in North Carolina, a colony needs treatment, has substantial capped brood and will keep its honey supers on. The beekeeper cannot return June 11. Assuming all other conditions are met, favor the 14-day option. The 20-day option needs a day-10 strip change. The weather exception does not cover scheduling conflicts. | F8–F11. June 1 plus 10 days is June 11. Synthetic scenario. | Carsten · 2026-12-14 · Approved |
 
 Keep experimental hot-weather methods outside the recommendations. Do not use practitioner reports to extend the application range in F5.
+
+## Oxalic acid review
+
+| ID | Proposed interpretation and limits | Original passage | Human decision |
+| --- | --- | --- | --- |
+| O1 | US Api-Bioxal (EPA 73291-2) contains 97% oxalic acid dihydrate. Api-Bioxal RTU Beehive Solution (EPA 73291-3) contains 6.2%. Confirm the registration number before selecting directions. Do not transfer instructions between these formulations. | [EPA product table][E], entries 73291-2 and 73291-3. [Api-Bioxal, May 14, 2024, PDF p. 1](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20240514.pdf#page=1) and [active ingredient, p. 3](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20240514.pdf#page=3). Codex, 2026-12-14, supported for identity only. | Pending |
 
 ## Evidence gaps and release steps
 

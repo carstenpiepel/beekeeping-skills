@@ -1,7 +1,7 @@
 # 16. Varroa treatment choice and timing
 
 - Status — Approved
-- Approval — [PR #2](https://github.com/carstenpiepel/beekeeping-skills/pull/2), 2026-12-14. Initial [implementation review](16-review.md) complete for Apiguard and Apivar. Formic Pro rules reviewed. Worked example pending. Release checks remain open.
+- Approval — [PR #2](https://github.com/carstenpiepel/beekeeping-skills/pull/2), 2026-12-14. Initial [implementation review](16-review.md) complete for Apiguard and Apivar. Formic Pro rules and example reviewed. Oxalic acid review in progress. Release checks remain open.
 - Subject slug — `varroa-treatment`
 - Region and audience — US hobbyists and small-scale sideline beekeepers, with North Carolina examples
 

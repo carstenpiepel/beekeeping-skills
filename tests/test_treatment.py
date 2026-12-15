@@ -66,6 +66,15 @@ class TreatmentTests(unittest.TestCase):
                      "frame top bars", "lower brood chamber"):
             self.assertIn(term, common)
 
+    def test_formic_pro_return_visit(self):
+        example = next(line for line in PRODUCTS.read_text().splitlines()
+                       if line.startswith("- **Formic Pro, June 1, NC.**"))
+        visit = date(2026, 6, 1) + timedelta(days=10)
+        for term in (f"{visit:%B} {visit.day}", "favor the 14-day", "capped brood",
+                     "honey supers", "20-day", "weather", "[FP]", "[FO]"):
+            self.assertIn(term, example)
+        self.assertRegex(REVIEW.read_text(), r"(?m)^\| F23 \| .* · Approved \|$")
+
     def test_calendar_examples(self):
         text = PRODUCTS.read_text()
         start = date(2026, 9, 1)
