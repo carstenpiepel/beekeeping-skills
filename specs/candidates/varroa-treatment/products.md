@@ -1,4 +1,4 @@
-# Apiguard and Apivar
+# Apiguard, Apivar and Formic Pro
 
 **Review copy.** Use only with the [decision guide](SKILL.md). Do not recommend use from this draft.
 
@@ -66,6 +66,50 @@ Remove all Apivar strips at least two weeks before the anticipated start of the 
 
 Wait at least 14 days after removing the strips before placing honey supers back on the hive. Calculate this waiting period from the actual removal date, including any treatment extension. This interval alone cannot establish a harvest date. [AP5]
 
+## Formic Pro, EPA 75710-3
+
+US Formic Pro contains 42.25% formic acid, EPA Reg. No. 75710-3. Mite-Away Quick Strips is a separate product (75710-2). Do not transfer directions between them. [FE]
+
+### Check the colony and timing
+
+Formic Pro is designed for standard Langstroth or equivalent hives with one or two brood chambers. The colony should have at least 10,000 bees, roughly enough to cover six 9-inch deep frames. Ask how many frames the bees cover, not how many contain brood. [FP]
+
+The bottom entrance must span the full width of the hive, be at least ½ inch high and remain fully open throughout treatment. Remove entrance reducers, mouse guards and any other restrictions. If the hive has a screened bottom board, the label recommends closing off the screen to limit formic acid vapor loss. The screen cannot substitute for the open entrance. [FP]
+
+Check the forecast for the first three days, including application day. The outdoor daytime high should be 50–85°F on application day. Temperatures of 92°F or higher during the first three days may cause excessive losses of adult bees, brood and queens. [FP]
+
+Before starting Formic Pro, check that the colony has good food reserves. The label advises against feeding inside the hive during treatment. If the colony will need in-hive feeding during the proposed treatment window, flag the conflict and reassess timing or alternatives. [FP]
+
+Consider the risk of queen loss when choosing Formic Pro. Treatment may trigger supersedure of a vulnerable queen at any age. Check that the colony is queenright one full month after application. [FP] [FH]
+
+Husbandry precaution. Before recommending Formic Pro, consider how the colony could replace a lost queen. If the colony is unlikely to raise a queen that can mate successfully and the beekeeper cannot obtain a mated replacement in time, avoid Formic Pro. If mite control is urgent, seek a suitable alternative promptly. [FP] [FQ]
+
+### Choose a regimen
+
+The manufacturer recommends the 14-day treatment for controlling Varroa under capped brood and the 20-day treatment for controlling phoretic mites on adult bees. When substantial capped brood is present and controlling reproductive mites is a priority, favor the 14-day treatment if all other treatment conditions are satisfied. [FO]
+
+For the 14-day treatment, apply both strips at the same time. Lay them flat across the frame top bars in the heart of the brood-rearing area of the lower brood chamber. Stagger them across the full width as shown in the label diagram. Leave about 2 inches between the strips and 4 inches between each end of the brood chamber and the nearest outer edge of a strip. [FP]
+
+For the 20-day treatment, use one strip at a time. On day 0, lay one strip across the frame top bars in the center of the lower brood chamber, in the heart of the brood-rearing area. On day 10, remove the first strip and replace it with a second strip. If weather prevents application on day 10, the second strip may be delayed but must be applied as soon as weather permits to complete treatment. [FP]
+
+For either Formic Pro regimen, honey supers may be on the hive during treatment. At application, add a honey super with frames if a strong colony needs room to expand or if a honey flow is expected. Queen excluders may remain in place. [FP]
+
+NOD harvest guidance. Leave honey supers in place during treatment. Honey may be harvested immediately after treatment is complete. [FG]
+
+Allow at least one month between separate Formic Pro treatments, regardless of the regimen selected. The second strip in the 20-day regimen is part of the same treatment. [FO]
+
+Do not use Formic Pro concurrently with any other miticide, regardless of the treatment regimen selected. [FP]
+
+The Formic Pro label says rotation with other miticides is unnecessary because mites are unlikely to develop resistance to formic acid. Prior use of Formic Pro alone does not rule it out for the next treatment. [FP]
+
+### During and after treatment
+
+Leave the colony undisturbed throughout treatment except for the strip change under the 20-day regimen. During the first three days, the bees may spread out to regulate formic acid vapor levels. You may also see bees clustering outside the entrance (bearding). [FP]
+
+Expect some brood loss early in treatment. You may also see up to 1,200–1,500 dead adult bees (up to two cups) at the hive entrance during treatment. The label compares this amount to one day of natural mortality. Do not assume that repeated daily losses of this size are normal. [FP]
+
+Spent strips can remain after treatment ends. [FP]
+
 ## Examples
 
 - **September 1, NC. Harvest planned for September 10.** Neither Apiguard nor Apivar can be started on September 1 while surplus honey supers remain on the hive. Reassess treatment options after harvest and super removal. If mite levels warrant immediate intervention, seek suitable alternatives promptly rather than waiting until September 10. [AG4] [AP5]
@@ -88,6 +132,12 @@ The additional 14 days apply only when the bee cluster has moved away from the s
 
 Checked 2026-12-14 by Codex. Carsten approved the cited interpretations on 2026-12-14. Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
 
+[FE]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives "EPA, US Varroa products, 2026, 75710-2 and 75710-3"
+[FP]: https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9 "EPA, Formic Pro, 2023-01-30, PDF p. 9, General Information through Post Application"
+[FO]: https://nodglobal.com/formic-pro-application/ "NOD, Application Options, both regimens, checked 2026-12-14"
+[FG]: https://nodglobal.com/wp-content/uploads/2025/09/USA-FormicPro-Guide_2024_DIGITAL.pdf#page=12 "NOD, US Formic Pro guide, 2024, p. 12, Formic Pro Safeguards Your Honey"
+[FH]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=27 "HBHC, June 2026, ninth edition, p. 27, Disadvantages"
+[FQ]: https://edis.ifas.ufl.edu/publication/IN1457/pdf#page=3 "UF/IFAS, The Basics of Queen Management, p. 3, requeening options, checked 2026-12-14"
 [AG3]: https://www3.epa.gov/pesticides/chem_search/ppls/079671-00001-20240917.pdf#page=3 "EPA 79671-1, Apiguard, 2024-09-17, p. 3, precautions and PPE"
 [AG4]: https://www3.epa.gov/pesticides/chem_search/ppls/079671-00001-20240917.pdf#page=4 "EPA 79671-1, Apiguard, 2024-09-17, p. 4, general information and restrictions"
 [V]: https://www.vita-europe.com/beehealth/wp-content/uploads/apiguard-faq.pdf#page=3 "Vita Bee Health, Apiguard FAQ, October 2021, p. 3, questions 14–15, ventilation and bee behavior"

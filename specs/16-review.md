@@ -1,6 +1,6 @@
 # Spec 16 · Publication hold
 
-[Read the candidate](candidates/varroa-treatment/SKILL.md) alongside the [approved requirements](16-varroa-treatment.md). The candidate is outside the released plugin. Carsten approved the initial 28 interpretations, including the [product instructions and examples](candidates/varroa-treatment/products.md). Release still requires a current label and registration check. Version 1.1.0 is proposed.
+[Read the candidate](candidates/varroa-treatment/SKILL.md) alongside the [approved requirements](16-varroa-treatment.md). The candidate is outside the released plugin. Carsten approved the initial 28 interpretations and 22 Formic Pro items, including the [product instructions and examples](candidates/varroa-treatment/products.md). Release still requires a current label and registration check. Version 1.1.0 is proposed.
 
 ## Maintainer checklist
 
@@ -8,7 +8,8 @@ Codex assisted with source checks and recorded Carsten’s decisions on 2026-12-
 
 - **G** covers US Apiguard 25% thymol gel, 50 g aluminum trays, EPA 79671-1, September 17, 2024 notification, NC product 20060244.
 - **A** covers US Apivar 3.33% amitraz strips, EPA 87243-1, July 15, 2021 acceptance, NC product 20130801. Exclude other registrations.
-- **Both** use the state checks below. Open [NPIRS State Public Products][S], explicitly select North Carolina and search each EPA number separately. The search results are form submissions with no stable result link. NPIRS supplied the product numbers and expiration years. The [state overview][N] explains the registration process and provides contact information only. This is dated reference evidence only. Recheck the current package and [NC registration unit][N] before publication and use. The EPA product index matched both identities. The label history service timed out, so verify whether newer directions supersede either cited file.
+- **F** covers US Formic Pro (75710-3), January 30, 2023 amendment, NC product 20170831.
+- **All three** use the state checks below. Open [NPIRS State Public Products][S], explicitly select North Carolina and search each EPA number separately. The search results are form submissions with no stable result link. NPIRS supplied the product numbers and expiration years. The [state overview][N] explains the registration process and provides contact information only. This is dated reference evidence only. Recheck the current package and [NC registration unit][N] before publication and use. The EPA product index matched all three identities. The label history service timed out, so verify whether newer directions supersede any cited file.
 
 | ID | Proposed interpretation and limits | Original passage | Human decision |
 | --- | --- | --- | --- |
@@ -45,7 +46,9 @@ On 2026-12-14 Carsten approved keeping detailed safety checks in this record. Ro
 
 ## Formic Pro review
 
-Review one item at a time. The initial approvals do not extend to this product. Keep it out of treatment recommendations until the applicable label, state registration, directions, restrictions, safety and examples have been verified and approved. Review oxalic acid formulations separately afterward.
+F1–F22 cover the cited editions. The candidate includes the decision rules. F21 and F22 remain here for safety verification. F23 is a proposed example only.
+
+For independent review, compare the Formic Pro section of products.md with F1–F22. Check the direct label PDF and the manufacturer’s text leaflet linked in the rows. Report missing access separately from a contradiction. Record the URL and failure if available. A dated NPIRS lookup, current registration and client delivery are separate checks. No automated check can approve release.
 
 | ID | Proposed interpretation and limits | Original passage | Human decision |
 | --- | --- | --- | --- |
@@ -70,7 +73,8 @@ Review one item at a time. The initial approvals do not extend to this product. 
 | F19 | Expect some brood loss early in treatment. You may also see up to 1,200–1,500 dead adult bees (up to two cups) at the hive entrance during treatment. The label compares this amount to one day of natural mortality. Do not assume that repeated daily losses of this size are normal. | [EPA label, PDF p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9) and [NOD US leaflet, p. 2](https://nodglobal.com/wp-content/uploads/2024/07/US-FP-PL-011.pdf#page=2), General Information and Post Application. Codex, 2026-12-14, supported. The comparison does not establish a daily safety threshold. | Carsten · 2026-12-14 · Approved as revised |
 | F20 | Spent Formic Pro strips may remain in the hive after treatment is complete. When you remove them, compost them if local regulations allow it. Follow all applicable disposal rules. Under the 20-day regimen, you still need to remove the first strip when replacing it with the second. | [EPA label, PDF p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9) and [NOD US leaflet, p. 2](https://nodglobal.com/wp-content/uploads/2024/07/US-FP-PL-011.pdf#page=2), Post Application and Option Two. Codex, 2026-12-14, supported. Applies only to spent strips. | Carsten · 2026-12-14 · Approved |
 | F21 | Everyone applying or handling Formic Pro must wear coveralls over a long-sleeved shirt and long pants, socks and shoes, acid-resistant gloves made of PVC, neoprene or nitrile, and protective eyewear. Only handlers wearing the required protective equipment may be in the area during application. | [EPA label, PDF p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9) and [NOD US leaflet, p. 2](https://nodglobal.com/wp-content/uploads/2024/07/US-FP-PL-011.pdf#page=2), Handler Personal Protective Equipment and Directions for Use. Codex, 2026-12-14, supported. | Carsten · 2026-12-14 · Approved |
-| F22 | Formic Pro is corrosive and harmful if inhaled. Avoid breathing the vapor. Use outdoors only, stand upwind and keep water available for skin or eye exposure. Open the container carefully, especially in warm weather. | [EPA label, PDF p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9) and [NOD US leaflet, p. 2](https://nodglobal.com/wp-content/uploads/2024/07/US-FP-PL-011.pdf#page=2), Hazardous to Humans and Domestic Animals and User Safety Recommendations. Codex, 2026-12-14, supported. | Pending |
+| F22 | Formic Pro is corrosive and harmful if inhaled. Avoid breathing the vapor. Use outdoors only, stand upwind and keep water available for skin or eye exposure. Open the container carefully, especially in warm weather. | [EPA label, PDF p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9) and [NOD US leaflet, p. 2](https://nodglobal.com/wp-content/uploads/2024/07/US-FP-PL-011.pdf#page=2), Hazardous to Humans and Domestic Animals and User Safety Recommendations. Codex, 2026-12-14, supported. | Carsten · 2026-12-14 · Approved |
+| F23 | On June 1, a colony needs treatment, has substantial capped brood and will keep its honey supers on. The beekeeper cannot return June 11. Assuming all other conditions are met, favor the 14-day option. The 20-day option needs a day-10 strip change. The weather exception does not cover scheduling conflicts. | F8–F11. June 1 plus 10 days is June 11. Synthetic scenario, pending review. | Pending |
 
 Keep experimental hot-weather methods outside the recommendations. Do not use practitioner reports to extend the application range in F5.
 

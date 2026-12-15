@@ -31,9 +31,9 @@ Read all [product instructions and examples](products.md) before comparing optio
 
 For each option say what **fits**, **conflicts** or **needs confirmation**. Distinguish label limits, local effectiveness and preferences. Never extrapolate a short forecast. Recheck before starting and before later applications.
 
-### Rotation across all miticides
+### Rotation
 
-Review previous treatments and their active ingredients before recommending a new treatment. Where possible, rotate between miticides with different modes of action to reduce the risk of resistance developing. [EPA] [AP5]
+Review previous treatments and their active ingredients before recommending a new treatment. Check product exceptions (see Formic Pro in products.md). Where possible, rotate between miticides with different modes of action to reduce the risk of resistance developing. [EPA] [AP5]
 
 Changing brand names alone does not constitute effective rotation if the products use the same active ingredient. [AP5]
 

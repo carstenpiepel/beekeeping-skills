@@ -46,6 +46,16 @@ class TreatmentTests(unittest.TestCase):
         for detail in ("protective coveralls", "Chemical-resistant gloves", "Protective eyewear"):
             self.assertNotIn(detail, products)
 
+    def test_formic_pro_scope(self):
+        rows = [line for line in REVIEW.read_text().splitlines() if line.startswith("| F")]
+        approved = {row.split("|")[1].strip() for row in rows if "· Approved" in row}
+        self.assertTrue({f"F{i}" for i in range(1, 23)} <= approved)
+        body = PRODUCTS.read_text().split("## Formic Pro, EPA 75710-3")[1].split("## Examples")[0]
+        for term in ("10,000 bees", "50–85°F", "92°F", "day 10", "14-day", "20-day",
+                     "honey supers", "mated replacement", "one full month", "in-hive feeding"):
+            self.assertIn(term, body)
+        self.assertNotIn("gloves", body)
+
     def test_calendar_examples(self):
         text = PRODUCTS.read_text()
         start = date(2026, 9, 1)
