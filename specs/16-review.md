@@ -128,11 +128,28 @@ On 2026-12-15 Codex rechecked the powder claims against the [June 24, 2025 EPA a
 
 ### Draft inquiry for NCDA&CS
 
-**Subject** — VarroxSan 94413-3, North Carolina product 20240534
+**Subject** — Does a North Carolina beekeeper need certification to use VarroxSan (EPA 94413-3)?
 
-Could you confirm whether a North Carolina hobbyist without pesticide applicator certification may independently purchase and apply VarroxSan to their own colonies? NPIRS shows a federal restriction and no state restriction. EPA’s December 2026 Section 3 registration data also flags the product as restricted, but I could not find a restricted-use statement on the [March 17, 2026 label](https://www3.epa.gov/pesticides/chem_search/ppls/094413-00003-20260317.pdf#page=3).
+Dear NCDA&CS Pesticide Registration Team,
 
-Which classification and label apply in North Carolina? If the federal entry needs clarification, could you direct me to the appropriate EPA contact?
+I’m a North Carolina beekeeper preparing a guide to Varroa mite treatments for hobbyists and small-scale beekeepers. I’m checking which products beekeepers can use on their own hives before including them in the guide.
+
+Could you confirm whether a North Carolina hobbyist without pesticide applicator certification may purchase VarroxSan and apply it to their own colonies without supervision by a certified applicator? I’m asking about Vita Bee Health Limited’s oxalic acid strips, EPA registration 94413-3, North Carolina product 20240534.
+
+When I checked the records on December 15, 2026, I found two indications of a federal restriction that I couldn’t reconcile with the product labeling.
+
+- In [NPIRS](https://www.npirs.org/state/state_menu.aspx?state=NC), I selected North Carolina and searched for EPA registration 94413-3. The record shows “Federally Restricted” as YES and “State Restricted” as NO.
+- In [EPA’s Section 3 Basic Registration Information](https://www.epa.gov/ingredients-used-pesticide-products/ppis-download-product-information-data), the December 14 product.txt file shows T in the restricted-use field (RUP_FLAG, column 103) for record 09441300003.
+
+I understand that federal and state restrictions are separate. What puzzles me is that I couldn’t find a “Restricted Use Pesticide” statement on either the [EPA-approved label dated March 17, 2026, PDF page 3](https://www3.epa.gov/pesticides/chem_search/ppls/094413-00003-20260317.pdf#page=3) or [Vita’s US 20-strip pouch, page 1](https://www.vita-europe.com/beehealth/wp-content/uploads/3788-20-strip-VarroxSan-USA-pouch-label.pdf#page=1).
+
+Could you help me interpret the federal designation and point me to the current label or guidance that applies in North Carolina? If EPA needs to clarify the record, I’d appreciate a referral to the appropriate contact.
+
+Thank you for helping me give other beekeepers accurate guidance.
+
+Best regards,
+
+Carsten
 
 ## Evidence gaps and release steps
 
