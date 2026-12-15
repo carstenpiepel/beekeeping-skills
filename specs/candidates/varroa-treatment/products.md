@@ -88,6 +88,8 @@ Husbandry precaution. Before recommending Formic Pro, consider how the colony co
 
 The manufacturer recommends the 14-day treatment for controlling Varroa under capped brood and the 20-day treatment for controlling phoretic mites on adult bees. When substantial capped brood is present and controlling reproductive mites is a priority, favor the 14-day treatment if all other treatment conditions are satisfied. [FO]
 
+**Preparation for both regimens.** Leave the brood frames undisturbed during application. Remove the strips from the outer sachet and separate them. Keep the eco-paper wrap on each strip because it acts as a wick. Place the strip or strips on the frame top bars in the only brood chamber or, in a two-box brood nest, the lower brood chamber. Use no additional spacer. Follow the selected treatment option for strip count and exact positioning. [FP]
+
 For the 14-day treatment, apply both strips at the same time. Lay them flat across the frame top bars in the heart of the brood-rearing area of the lower brood chamber. Stagger them across the full width as shown in the label diagram. Leave about 2 inches between the strips and 4 inches between each end of the brood chamber and the nearest outer edge of a strip. [FP]
 
 For the 20-day treatment, use one strip at a time. On day 0, lay one strip across the frame top bars in the center of the lower brood chamber, in the heart of the brood-rearing area. On day 10, remove the first strip and replace it with a second strip. If weather prevents application on day 10, the second strip may be delayed but must be applied as soon as weather permits to complete treatment. [FP]

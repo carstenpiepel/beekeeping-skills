@@ -56,6 +56,16 @@ class TreatmentTests(unittest.TestCase):
             self.assertIn(term, body)
         self.assertNotIn("gloves", body)
 
+    def test_formic_pro_preparation_precedes_both_regimens(self):
+        formic = PRODUCTS.read_text().split("## Formic Pro, EPA 75710-3")[1].split("## Examples")[0]
+        common = formic.split("For the 14-day treatment")[0].split("For the 20-day treatment")[0]
+        for text in (CANDIDATE.read_text(), common):
+            for term in ("eco-paper wrap", "wick", "no additional spacer"):
+                self.assertIn(term, text.lower())
+        for term in ("brood frames undisturbed", "outer sachet", "separate them",
+                     "frame top bars", "lower brood chamber"):
+            self.assertIn(term, common)
+
     def test_calendar_examples(self):
         text = PRODUCTS.read_text()
         start = date(2026, 9, 1)

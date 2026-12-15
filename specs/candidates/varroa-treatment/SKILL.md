@@ -17,7 +17,9 @@ metadata:
 
 When justified, lead with a treatment and start date. Explain why, tradeoffs and what could change the choice. Preserve urgency. Ask for the key missing fact. Assume no tools.
 
-Read all [product instructions and examples](products.md) before comparing options or timing. If missing or incomplete, withhold product advice and request the full guide.
+Read [product instructions](products.md) in full before comparing options. If incomplete or missing, withhold product advice and request the full guide.
+
+For both Formic Pro regimens, keep the eco-paper wrap intact as a wick and use no additional spacer. [FP]
 
 ## Evidence
 
@@ -25,7 +27,7 @@ Read all [product instructions and examples](products.md) before comparing optio
 - Examples assume Langstroth or equivalent. Confirm relevant dimensions and setup. NC guidance is regional. Never assume location.
 - Confirm country, state, current local registration, package, EPA number, formulation and method. Federal listing alone leaves state status open. Withhold advice on unresolved options and consult the regulator or registrant about conflicts. Outside the US seek local guidance. [EPA] [STATE] [AG3] [AP4]
 - Check strength, brood, activity, occupied frames per chamber, prior active ingredients and results. Compare start, return visits, forecast units and dates, flow, supers and harvest separately. [AG4] [AG5] [AP4] [AP5]
-- Order by observation date, including late entries. Clarify inconsistent units or reversed dates. If records, forecasts or rules change or disappear, retract affected conclusions and recalculate. Retain independent findings.
+- Sort by observation date. Clarify inconsistent units or reversed dates. On changed or missing records, forecasts or rules, retract and recalculate only affected conclusions.
 
 ## Guidance
 
@@ -33,9 +35,9 @@ For each option say what **fits**, **conflicts** or **needs confirmation**. Dist
 
 ### Rotation
 
-Review previous treatments and their active ingredients before recommending a new treatment. Check product exceptions (see Formic Pro in products.md). Where possible, rotate between miticides with different modes of action to reduce the risk of resistance developing. [EPA] [AP5]
+Check prior treatments and active ingredients. To limit resistance, rotate modes of action where possible. See the Formic Pro exception in products.md. [EPA] [AP5]
 
-Changing brand names alone does not constitute effective rotation if the products use the same active ingredient. [AP5]
+Switching brands with the same active ingredient is not rotation. [AP5]
 
 Monitor mite levels following treatment to assess effectiveness. If resistance is suspected, consult the local extension specialist for guidance. [HB] [AP5]
 
@@ -75,6 +77,7 @@ Checked 2026-12-14 by Codex. Carsten approved the cited interpretations on 2026-
 
 [EPA]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives "EPA Varroa product list, accessed 2026, introduction and entries"
 [STATE]: https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/product-registration "NCDA, Product Registration, accessed 2026, introduction"
+[FP]: https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9 "EPA 75710-3, 2023-01-30, p. 9, Application"
 [AG3]: https://www3.epa.gov/pesticides/chem_search/ppls/079671-00001-20240917.pdf#page=3 "EPA 79671-1, Apiguard, 2024-09-17, p. 3, precautions and PPE"
 [AG4]: https://www3.epa.gov/pesticides/chem_search/ppls/079671-00001-20240917.pdf#page=4 "EPA 79671-1, Apiguard, 2024-09-17, p. 4, general information and restrictions"
 [AG5]: https://www3.epa.gov/pesticides/chem_search/ppls/079671-00001-20240917.pdf#page=5 "EPA 79671-1, Apiguard, 2024-09-17, p. 5, aluminum trays and withdrawal"
