@@ -23,7 +23,7 @@ Read all [product instructions and examples](products.md) before comparing optio
 
 - Separate planning from an assessed need. For “five mites”, ask when, method, bees sampled or days exposed, and colony phase. Use the monitoring guide if available. A count or month alone cannot establish urgency. [HB]
 - Examples assume Langstroth or equivalent. Confirm relevant dimensions and setup. NC guidance is regional. Never assume location.
-- Confirm country, state, current local registration, package, EPA number, formulation and method. Read the complete applicable label before use. Federal listing alone leaves state status open. Withhold advice on unresolved options and consult the regulator or registrant about conflicts. Outside the US seek local guidance. [EPA] [STATE] [AG3] [AP4]
+- Confirm country, state, current local registration, package, EPA number, formulation and method. Federal listing alone leaves state status open. Withhold advice on unresolved options and consult the regulator or registrant about conflicts. Outside the US seek local guidance. [EPA] [STATE] [AG3] [AP4]
 - Check strength, brood, activity, occupied frames per chamber, prior active ingredients and results. Compare start, return visits, forecast units and dates, flow, supers and harvest separately. [AG4] [AG5] [AP4] [AP5]
 - Order by observation date, including late entries. Clarify inconsistent units or reversed dates. If records, forecasts or rules change or disappear, retract affected conclusions and recalculate. Retain independent findings.
 
@@ -63,7 +63,7 @@ Do not assume treatment success or automatically repeat a treatment. Follow prod
 
 ## Limits
 
-Verify full directions including dose, method, protection, entry and disposal. Reject improvised mixtures, shortened courses and adjustments based on package size, retailers or past use. If nothing fits, explain why and seek prompt local help. [AG3] [AP4]
+Verify all label requirements. Link to the complete label before use. Give PPE, handling, storage and disposal details only when asked or relevant to feasibility or timing. Reject improvised mixtures, shortened courses and adjustments based on package size, retailers or past use. If nothing fits, explain why and seek prompt local help. [AG3] [AP4]
 
 ## Credit
 

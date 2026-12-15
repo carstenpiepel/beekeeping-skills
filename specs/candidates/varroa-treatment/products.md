@@ -30,14 +30,7 @@ NC State Extension recommends a more conservative approach to Apiguard treatment
 
 Present these recommendations separately from the EPA label requirements. Where practical, favor the more conservative NC State guidance while explaining the differences to the beekeeper. [AG4] [AG5] [NC]
 
-When applying or handling Apiguard, wear all of the following [AG3]
-
-- Long-sleeved shirt and long pants
-- Socks and shoes
-- Chemical-resistant gloves
-- Protective eyewear (goggles, face shield or safety glasses)
-
-Only handlers wearing the required protective equipment may be present in the treatment area during application. [AG3]
+Check handler access and protection requirements before scheduling. [AG3]
 
 **Safety note:** The EPA label specifies a 48-hour restricted-entry interval for treated areas. [AG4]
 
@@ -54,10 +47,6 @@ Determine the number of Apivar strips based on the number of frames occupied by 
 The application rate is one strip per five frames of bees, with a maximum of two strips per brood chamber per application. [AP4] [AP5]
 
 Confirm both colony strength and brood chamber configuration before determining the appropriate number of strips. [AP4] [AP5]
-
-Wear protective coveralls over clothing, with at least a short-sleeved shirt and shorts underneath, together with socks, footwear and chemical-resistant gloves. [AP4]
-
-Avoid inhaling vapors when opening the sealed package. Prevent contact with skin, eyes and clothing. Wash thoroughly with soap and water after handling. Remove and wash contaminated clothing before reuse. [AP4]
 
 Install Apivar strips immediately after opening the package. Separate the paired strips and suspend each strip between two comb frames within the brood area or bee cluster. [AP4]
 

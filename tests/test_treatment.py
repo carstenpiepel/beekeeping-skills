@@ -32,6 +32,20 @@ class TreatmentTests(unittest.TestCase):
             for term in ("77°F", "ventilation", "manufacturer", "mid-treatment", "[V]"):
                 self.assertIn(term, section)
 
+    def test_safety_scope(self):
+        guide = CANDIDATE.read_text()
+        products = PRODUCTS.read_text()
+        review = REVIEW.read_text()
+        self.assertIn("asked or relevant to feasibility", guide)
+        self.assertIn("complete label", guide)
+        self.assertIn("restricted-entry interval", products)
+        for key in ("G10", "A8", "F21"):
+            row = next(line for line in review.splitlines() if line.startswith(f"| {key} |"))
+            self.assertIn("gloves", row)
+            self.assertIn("Approved", row)
+        for detail in ("protective coveralls", "Chemical-resistant gloves", "Protective eyewear"):
+            self.assertNotIn(detail, products)
+
     def test_calendar_examples(self):
         text = PRODUCTS.read_text()
         start = date(2026, 9, 1)

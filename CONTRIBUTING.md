@@ -16,6 +16,8 @@ Separate general principles from North Carolina examples and NC State Extension 
 
 For treatment selection, start with the best-supported choice and timing for the colony. Explain the deciding constraint, a viable alternative if one exists, and how to check the outcome. If options are equally suitable, explain the tradeoff. If a critical fact is missing, ask for it. If nothing fits, explain the conflict and preserve any urgency.
 
+Keep verified protective equipment, handling, storage and disposal details in the review record. In routine answers, link to the full label and focus on the treatment decision, return visits and follow-up. Explain specific precautions when requested or when they affect feasibility, such as missing protective equipment or a planned visit during a restricted-entry interval.
+
 Use [Honey bee development](references/honey-bee-development.md) to cross-check brood timelines in examples. Use the [research library](references/README.md) to find university resources and check the regional context. Verify biological claims against the cited publications. When a shared fact changes, review affected guides and examples together. Include the evidence each standalone guide needs in the guide itself.
 
 ## Review a change

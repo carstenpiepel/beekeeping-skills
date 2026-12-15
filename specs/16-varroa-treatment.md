@@ -48,7 +48,7 @@ Use the proposed start, forecast with units and coverage dates, current and plan
 
 ### TRT-5. Bound the advice
 
-Verify dose, method, protective equipment and restrictions in the cited directions even when the answer only compares timing. Direct the beekeeper to the complete applicable label before use. Never infer directions from package size, a previous application, a retailer calculator or another formulation. Exclude improvised mixtures, off-label adjustments and automatic repeat treatments. Keep comparisons useful when precise application details are unavailable by explaining which checks remain.
+Verify dose, method, protective equipment and restrictions in the cited directions even when the answer only compares timing. Keep detailed safety checks in the review record. Direct the beekeeper to the complete applicable label before use. Include protective equipment, handling, storage and disposal details only when requested or when they affect the choice or schedule. Never infer directions from package size, a previous application, a retailer calculator or another formulation. Exclude improvised mixtures, off-label adjustments and automatic repeat treatments. Keep comparisons useful when precise application details are unavailable by explaining which checks remain.
 
 ### TRT-6. Plan follow-up
 
