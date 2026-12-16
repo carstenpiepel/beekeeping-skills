@@ -1,5 +1,4 @@
-"""Offline regression checks for the Spec 16 candidate. No pesticide advice is generated."""
-import json
+"""Offline regression checks for the Spec 16 guide. No pesticide advice is generated."""
 import re
 import unittest
 import shutil
@@ -10,14 +9,14 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CANDIDATE = ROOT / "specs/candidates/varroa-treatment/SKILL.md"
-PRODUCTS = CANDIDATE.with_name("products.md")
+GUIDE = ROOT / "plugins/beekeeping/skills/varroa-treatment/SKILL.md"
+PRODUCTS = GUIDE.with_name("products.md")
 REVIEW = ROOT / "specs/16-review.md"
 
 
 class TreatmentTests(unittest.TestCase):
     def test_revised_label_links(self):
-        for guide in (CANDIDATE, PRODUCTS):
+        for guide in (GUIDE, PRODUCTS):
             self.assertIn("075710-00003-20231201.pdf#page=9", guide.read_text())
         products = PRODUCTS.read_text()
         self.assertIn("Fatal if swallowed or inhaled", products)
@@ -25,7 +24,7 @@ class TreatmentTests(unittest.TestCase):
             self.assertIn(f"073291-00002-20260707.pdf#page={page}", products)
 
     def test_comparison(self):
-        text = CANDIDATE.read_text() + PRODUCTS.read_text()
+        text = GUIDE.read_text() + PRODUCTS.read_text()
         for phrase in ("79671-1", "87243-1", "daily maximum", "60°F", "105°F",
                        "above 77°F", "48-hour restricted-entry interval for treated areas", "14 days", "42 days", "56 days",
                        "resistance", "honey flow", "needs confirmation", "actual removal"):
@@ -41,7 +40,7 @@ class TreatmentTests(unittest.TestCase):
                 self.assertIn(term, section)
 
     def test_safety_scope(self):
-        guide = CANDIDATE.read_text()
+        guide = GUIDE.read_text()
         products = PRODUCTS.read_text()
         review = REVIEW.read_text()
         self.assertIn("asked or relevant to feasibility", guide)
@@ -114,7 +113,7 @@ class TreatmentTests(unittest.TestCase):
     def test_formic_pro_preparation_precedes_both_regimens(self):
         formic = PRODUCTS.read_text().split("## Formic Pro, EPA 75710-3")[1].split("## HopGuard 3")[0]
         common = formic.split("For the 14-day treatment")[0].split("For the 20-day treatment")[0]
-        for text in (CANDIDATE.read_text(), common):
+        for text in (GUIDE.read_text(), common):
             for term in ("eco-paper wrap", "wick", "no additional spacer"):
                 self.assertIn(term, text.lower())
         for term in ("brood frames undisturbed", "outer sachet", "separate them",
@@ -146,7 +145,7 @@ class TreatmentTests(unittest.TestCase):
         for row in rows:
             decision = row.split("|")[-2].strip()
             self.assertIn("· Approved", decision)
-        for guide in (CANDIDATE, PRODUCTS):
+        for guide in (GUIDE, PRODUCTS):
             for term in ("VarroxSan", "94413-3"):
                 self.assertNotIn(term, guide.read_text())
         for label in ("073291-00002-20260707", "073291-00003-20260515"):
@@ -188,7 +187,7 @@ class TreatmentTests(unittest.TestCase):
         ids = re.findall(r"^\| (TRT-E?\d+) \|", spec, re.M)
         self.assertEqual(len(ids), 12)
         self.assertCountEqual(ids, re.findall(r"^\| (TRT-E?\d+) \|", review, re.M))
-        for guide in (CANDIDATE, PRODUCTS):
+        for guide in (GUIDE, PRODUCTS):
             with self.subTest(guide=guide):
                 self.check_sources(guide.read_text())
 
@@ -199,14 +198,14 @@ class TreatmentTests(unittest.TestCase):
         self.assertTrue({"NC", "AG4", "AP4", "AP5"} <= keys)
 
     def test_full_guide(self):
-        entry = CANDIDATE.read_text()
+        entry = GUIDE.read_text()
         self.assertIn("(products.md)", entry)
         self.assertIn("withhold product advice", entry)
         self.assertIn("(SKILL.md)", PRODUCTS.read_text())
         self.assertLess(len(entry.encode()), 8000)
 
     def test_resistance_context(self):
-        text = CANDIDATE.read_text()
+        text = GUIDE.read_text()
         for qualifier in ("NC State Extension currently recommends against using Apivar", "can still vary among apiaries",
                           "every mite sampled from five commercial operations",
                           "CheckMite+ (coumaphos)", "residues can accumulate in beeswax",
@@ -216,23 +215,34 @@ class TreatmentTests(unittest.TestCase):
                           "does not recommend Apistan as a routine treatment option"):
             self.assertIn(qualifier, text)
 
-    def test_premature_promotion_fails_even_with_matching_manifest_version(self):
+    def test_package_requires_complete_release_files(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             for directory in ("plugins", ".agents/plugins", ".claude-plugin", "LICENSES"):
                 shutil.copytree(ROOT / directory, root / directory)
             shutil.copy(ROOT / "validate.py", root)
             product = root / "plugins/beekeeping"
-            version = json.loads((product / "plugin.json").read_text())["version"]
-            copy = product / "skills/varroa-treatment/SKILL.md"
-            copy.parent.mkdir()
-            copy.write_text(CANDIDATE.read_text().replace('version: "1.1.0"', f'version: "{version}"'))
-            result = subprocess.run([sys.executable, str(root / "validate.py")],
-                                    capture_output=True, text=True)
-            self.assertNotEqual(result.returncode, 0)
-            self.assertIn("TRT-7", result.stderr)
+            folder = product / "skills/varroa-treatment"
+            reference = folder / "products.md"
 
-    def test_initial_approvals_await_release_checks(self):
+            def validate():
+                return subprocess.run([sys.executable, str(root / "validate.py")],
+                                      capture_output=True, text=True)
+
+            result = validate()
+            self.assertEqual(result.returncode, 0, result.stderr)
+            reference.unlink()
+            self.assertIn("products.md", validate().stderr)
+            reference.write_text("**Review copy.**\n" + PRODUCTS.read_text())
+            self.assertIn("draft treatment guide", validate().stderr)
+
+    def test_unconfirmed_editions_require_package_check(self):
+        for title in ("Norroa", "Apivar 2.0, EPA 87243-5"):
+            section = PRODUCTS.read_text().split("## " + title + "\n", 1)[1].split("\n## ", 1)[0]
+            self.assertIn("EPA label history was unavailable", section)
+            self.assertIn("Withhold this option", section)
+
+    def test_initial_approvals(self):
         review = REVIEW.read_text()
         initial, expansion = review.split("## Formic Pro review")
         self.assertIn("| F1 |", expansion)
@@ -243,4 +253,4 @@ class TreatmentTests(unittest.TestCase):
         keys = re.findall(r"^\[([A-Z0-9]+)\]:", review, re.M)
         self.assertEqual(len(keys), len(set(keys)))
         self.assertEqual(set(keys), set(re.findall(r"\]\[([A-Z0-9]+)\]", review)))
-        self.assertFalse((ROOT / "plugins/beekeeping/skills/varroa-treatment").exists())
+        self.assertIn("approved both revised label interpretations", review)

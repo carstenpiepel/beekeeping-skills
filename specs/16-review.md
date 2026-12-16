@@ -1,15 +1,15 @@
-# Spec 16 · Publication hold
+# Spec 16 · Treatment evidence for 1.1.0
 
-[Read the candidate](candidates/varroa-treatment/SKILL.md) alongside the [approved requirements](16-varroa-treatment.md). The candidate is outside the released plugin. Version 1.1.0 is proposed. The decisions below apply to their original editions. The release checks here take precedence over the historical decisions for changed sources.
+[Read the guide](../plugins/beekeeping/skills/varroa-treatment/SKILL.md) alongside the [approved requirements](16-varroa-treatment.md). The decisions below apply to their original editions. The release checks here take precedence over the historical decisions for changed sources.
 
 ## Release checks on 2026-12-16
 
-Codex compared the EPA documents. Carsten **approved both revised label interpretations on 2026-12-16** under TRT-7 for the rows and editions listed below. Registration and other release checks remain open.
+Codex compared the EPA documents. Carsten **approved both revised label interpretations on 2026-12-16** under TRT-7 for the rows and editions listed below. These approvals apply to the cited editions.
 
 - **Api-Bioxal powder, EPA 73291-2** (powder portions of O1, O4–O18 and O24–O27). The [July 7, 2026 warning and PPE, p. 4](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=4) adds inhalation to the fatal hazard in the opening sentence. The approval includes the updated inhalation warning. The comparison found no change to the respirators, [identity, p. 3](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=3), [restrictions and dribble, p. 5](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=5) or [package spray, vaporization and rotation, p. 6](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=6) compared with June 2025. The separate RTU label is unaffected.
 - **Formic Pro, EPA 75710-3** (label evidence for F1, F3–F9, F11, F13–F16, F18–F22 and dependent example F23). The [December 1, 2023 notification, p. 1](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20231201.pdf#page=1) adds dosage information to the [packaging, p. 3](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20231201.pdf#page=3). The [directions and precautions, p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20231201.pdf#page=9) still support the two strip schedules and the existing safety limits. The approved treatment advice remains unchanged.
 
-The [NC search][S] again showed Apiguard 79671-1, product 20060244, expiration year 2026. The weekly search limit prevented a fresh check of the other records. Retain their original dates and recheck before promotion. Confirm outstanding label histories for Norroa and Apivar 2.0 and recheck the manufacturer advisory. VarroxSan stays excluded while V1 is unresolved.
+The [NC search][S] again showed Apiguard 79671-1, product 20060244, expiration year 2026. The weekly search limit prevented a fresh check of the other records. For 1.1.0 Carsten accepted the December 14–16 checks with their original dates. No renewal is inferred. EPA label histories for Norroa and Apivar 2.0 remained unavailable. Codex rechecked the [manufacturer advisory][AVU] on December 16. The guide requires current registration and applicable package directions at the point of use. Withhold unresolved options. VarroxSan stays excluded while V1 is unresolved.
 
 ## Maintainer checklist
 
@@ -55,7 +55,7 @@ On 2026-12-14 Carsten approved keeping detailed safety checks in this record. Ro
 
 ## Formic Pro review
 
-F1–F22 cover the cited editions. The candidate includes the decision rules. F21 and F22 remain here for safety verification. F23 records the approved scheduling example.
+F1–F22 cover the cited editions. The guide includes the decision rules. F21 and F22 remain here for safety verification. F23 records the approved scheduling example.
 
 For independent review, compare the Formic Pro section of products.md with F1–F22. Check the direct label PDF and the manufacturer’s text leaflet linked in the rows. Report missing access separately from a contradiction. Record the URL and failure if available. A dated NPIRS lookup, current registration and client delivery are separate checks. No automated check can approve release.
 
@@ -89,7 +89,7 @@ Keep experimental hot-weather methods outside the recommendations. Do not use pr
 
 ## Oxalic acid review
 
-O1–O27 are approved. The [candidate guide](candidates/varroa-treatment/products.md#api-bioxal-decision) includes both formulations and the package example. The synthetic comparison checks cover the different dribble limits, package timing and rotation. O27 illustrates the same-day installation decision.
+O1–O27 are approved. The [guide](../plugins/beekeeping/skills/varroa-treatment/products.md#api-bioxal-decision) includes both formulations and the package example. The synthetic comparison checks cover the different dribble limits, package timing and rotation. O27 illustrates the same-day installation decision.
 
 On 2026-12-15 Codex rechecked the powder claims against the [June 24, 2025 EPA amendment](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20250624.pdf#page=1), which supersedes the May 2024 labeling. Earlier links below preserve the review history. For EPA 73291-2 use [identity, p. 3](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20250624.pdf#page=3) for O1, [use restrictions and application directions, p. 5](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20250624.pdf#page=5) for O4–O9, [protective equipment, p. 4](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20250624.pdf#page=4) for O10 and [vaporizer method, p. 6](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20250624.pdf#page=6) for O11. Codex found corresponding passages. Original approvals remain historical only for these rows. O10 and O11 also cited the old edition. O1 was reapproved against both amended labels on 2026-12-15. The vaporization rate changed. See O12 before discussing quantities.
 
@@ -175,7 +175,7 @@ Carsten
 
 ## HopGuard 3 review
 
-US individual colonies, including North Carolina. Codex checked the sources on 2026-12-15. Carsten approved H1–H10 together on 2026-12-15 with H9 revised. See the [candidate](candidates/varroa-treatment/products.md#hopguard-3). The quick knockdown claim for mites on adult bees and lower effectiveness with substantial capped brood were approved in [K5](16-speed-review.md). No concurrent treatment inference.
+US individual colonies, including North Carolina. Codex checked the sources on 2026-12-15. Carsten approved H1–H10 together on 2026-12-15 with H9 revised. See the [guide](../plugins/beekeeping/skills/varroa-treatment/products.md#hopguard-3). The quick knockdown claim for mites on adult bees and lower effectiveness with substantial capped brood were approved in [K5](16-speed-review.md). No concurrent treatment inference.
 
 | ID | Proposed interpretation and limits | Original passage | Human decision |
 | --- | --- | --- | --- |
@@ -201,7 +201,7 @@ Field observation (2026-12-15). The maintainer reported messy handling and signi
 
 ## Norroa review
 
-US individual colonies, EPA 94614-4 only. Codex checked the stamped May 12, 2026 label, NC record and HBHC on 2026-12-15. PDF page numbers below include the cover letter. The EPA history service was unavailable for this registration. Confirm the applicable edition before release. Carsten approved N1–N10, including revised N3 and N9. See the [candidate guide](candidates/varroa-treatment/products.md#norroa).
+US individual colonies, EPA 94614-4 only. Codex checked the stamped May 12, 2026 label, NC record and HBHC on 2026-12-15. PDF page numbers below include the cover letter. The EPA history service was unavailable for this registration. Confirm the applicable edition before recommending Norroa. Carsten approved N1–N10, including revised N3 and N9. See the [guide](../plugins/beekeeping/skills/varroa-treatment/products.md#norroa).
 
 [Approved K11 and K12](16-speed-review.md#norroa-us-epa-94614-4) still apply. Open brood is essential. Reproduction declines over weeks, so do not rely on Norroa alone for urgent control. Outside spring buildup or post-split timing the label specifies another miticide if above threshold. No pairing, interval or overlap is established here. Formic Pro must remain separate (F14). Rotate modes of action where possible.
 
@@ -229,7 +229,7 @@ US individual colonies, EPA 94614-4 only. Codex checked the stamped May 12, 2026
 
 ## Apivar 2.0 review
 
-US individual colonies, EPA 87243-5. Codex checked the December 17, 2025 [EPA amendment][AV1], NC record, HBHC and manufacturer guidance on 2026-12-15. The EPA history link from NPIRS was unavailable. Recheck the applicable edition and manufacturer advisory before release. PDF page numbers include the acceptance letter. Carsten approved B1–B10 together on 2026-12-15. See the [candidate guide](candidates/varroa-treatment/products.md#apivar-20-epa-87243-5). Original Apivar rows A1–A9 remain separate.
+US individual colonies, EPA 87243-5. Codex checked the December 17, 2025 [EPA amendment][AV1], NC record, HBHC and manufacturer guidance on 2026-12-15. The EPA history link from NPIRS was unavailable. Check the applicable edition and manufacturer advisory before recommending Apivar 2.0. PDF page numbers include the acceptance letter. Carsten approved B1–B10 together on 2026-12-15. See the [guide](../plugins/beekeeping/skills/varroa-treatment/products.md#apivar-20-epa-87243-5). Original Apivar rows A1–A9 remain separate.
 
 | ID | Proposed interpretation and limits | Original passage | Human decision |
 | --- | --- | --- | --- |
@@ -258,7 +258,7 @@ US individual colonies, EPA 87243-5. Codex checked the December 17, 2025 [EPA am
 
 VarroxSan remains excluded under V1. Api Life VAR and Thymovar are [deferred to a future release](16-varroa-treatment.md#future-treatment-reviews). Other oxalic acid products beyond the two Api-Bioxal formulations lack a complete paired label and local review here. No conclusion about their suitability follows from omission.
 
-Before promotion, hold if fewer than two verified options remain. Recheck any revised labels and state records. Move the entire approved guide folder into the plugin, replace the review banner and branch credit with the approved release attribution, update both manifests, guide versions, attribution links, README and changelog together, and replace the pending-state validator and test with an approved-package check. Follow [release checks](../CONTRIBUTING.md). A merge of this review copy alone does not deliver a new skill. Run `python validate.py` and `python -B -m unittest discover -s tests` to check the release and candidate separately.
+The plugin bundles both treatment files. Run `python validate.py` and `python -B -m unittest discover -s tests` and follow the [release checks](../CONTRIBUTING.md). Revisit the state records and label histories when access resumes. Reopen affected decisions if evidence changes.
 
 ## Synthetic review
 

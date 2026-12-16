@@ -4,7 +4,7 @@ description: "Interpret Varroa bee samples and sticky board counts, compare moni
 license: "CC-BY-SA-4.0"
 metadata:
   title: "Varroa monitoring and thresholds"
-  version: "1.0.0"
+  version: "1.1.0"
   sources_checked_on: "2026-12-13"
   region: "United States, with a North Carolina comparison"
 ---
@@ -53,7 +53,7 @@ For a known post-treatment board with more than a few mites, HBHC advises an alc
 
 ## Credit
 
-© 2026 Beekeeping Skills contributors. [Original guide](https://github.com/carstenpiepel/beekeeping-skills/tree/v1.0.0/plugins/beekeeping/skills/varroa-monitoring) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Adapted for standalone use from the authors’ initial monitoring guide. Referenced publications retain their own terms.
+© 2026 Beekeeping Skills contributors. [Original guide](https://github.com/carstenpiepel/beekeeping-skills/tree/v1.1.0/plugins/beekeeping/skills/varroa-monitoring) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Adapted for standalone use from the authors’ initial monitoring guide. Referenced publications retain their own terms.
 
 ## Sources
 

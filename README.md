@@ -6,19 +6,23 @@ Ask about an observation from a notebook, spreadsheet or inspection record. Each
 
 [Varroa monitoring](plugins/beekeeping/skills/varroa-monitoring/SKILL.md) covers bee samples, sticky boards and decisions about checking again. It compares US guidance with North Carolina recommendations. Tell your assistant where you keep bees and ask it to show the sources. Check local applicability before acting.
 
+[Varroa treatment](plugins/beekeeping/skills/varroa-treatment/SKILL.md) helps US beekeepers choose a treatment and start date for one colony. Include your state, brood, honey supers, forecast, previous treatments and when you can return.
+
+**Before treating**, check the current package label and state registration. The [review record](specs/16-review.md) documents North Carolina checks from December 14–16, 2026. We could not confirm whether the reviewed Norroa and Apivar 2.0 labels were the latest editions. The guide withholds either option until the applicable directions are confirmed. VarroxSan is excluded pending clarification of conflicting registration information.
+
 ## Beekeeping approach
 
 These skills are for hobbyists and sideline beekeepers who manage a small number of colonies individually. We focus on decisions you can make at a single hive with your own observations, equipment and time for return visits.
 
 Our examples generally assume Langstroth hives or equivalent equipment. Many examples draw on North Carolina conditions and NC State Extension guidance. Tell the assistant where you keep bees and how your hive is set up so it can account for local seasons, regulations and equipment differences.
 
-For now, these skills cover conventional beekeeping and animal husbandry. We assume the beekeeper actively monitors and manages Varroa and feeds colonies when needed. The current release covers Varroa monitoring. Feeding guidance is planned.
+For now, these skills cover conventional beekeeping and animal husbandry. We assume the beekeeper actively monitors and manages Varroa and feeds colonies when needed. The current release covers Varroa monitoring and treatment selection. Feeding guidance is planned.
 
 For a quick refresher, see [Honey bee development](references/honey-bee-development.md). It explains how to count from egg laying to adult emergence for workers, drones and queens. The [research library](references/README.md) also links to the University of Guelph and University of Florida beekeeping programs. These resources live in the repository, outside the installed plugin.
 
 ## Choose one installation
 
-**Standalone.** Copy the entire `plugins/beekeeping/skills/varroa-monitoring` folder into your client's skills directory. Keep the notices with the guide. Start a fresh chat and select the skill. Replace that folder to update it or remove it to uninstall.
+**Standalone.** Copy the entire `varroa-monitoring` or `varroa-treatment` folder from [skills](plugins/beekeeping/skills) into your client's skills directory. Keep `products.md` alongside the treatment guide. Keep the notices with the guide. Start a fresh chat and select the skill. Replace that folder to update it or remove it to uninstall.
 
 **Codex.** Register the marketplace and install the plugin.
 
@@ -28,7 +32,7 @@ codex plugin add beekeeping@beekeeping-skills
 codex plugin list --json
 ```
 
-In a new chat, start the question with `$beekeeping:varroa-monitoring`. To update, run `codex plugin marketplace upgrade beekeeping-skills` and reinstall the plugin. To uninstall, use `codex plugin remove beekeeping@beekeeping-skills` then `codex plugin marketplace remove beekeeping-skills`.
+In a new chat, start the question with `$beekeeping:varroa-monitoring` or `$beekeeping:varroa-treatment`. To update, run `codex plugin marketplace upgrade beekeeping-skills` and reinstall the plugin. To uninstall, use `codex plugin remove beekeeping@beekeeping-skills` then `codex plugin marketplace remove beekeeping-skills`.
 
 **Claude Code.** Register the same collection.
 
@@ -38,7 +42,7 @@ claude plugin install beekeeping@beekeeping-skills
 claude plugin details beekeeping
 ```
 
-Start a new session and enter `/beekeeping:varroa-monitoring` followed by your question. Update with `claude plugin marketplace update beekeeping-skills` and `claude plugin update beekeeping@beekeeping-skills`. Uninstall with `claude plugin uninstall beekeeping@beekeeping-skills` and `claude plugin marketplace remove beekeeping-skills`.
+Start a new session and enter `/beekeeping:varroa-monitoring` or `/beekeeping:varroa-treatment` followed by your question. Update with `claude plugin marketplace update beekeeping-skills` and `claude plugin update beekeeping@beekeeping-skills`. Uninstall with `claude plugin uninstall beekeeping@beekeeping-skills` and `claude plugin marketplace remove beekeeping-skills`.
 
 ## Check your version
 
