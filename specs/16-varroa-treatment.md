@@ -24,7 +24,14 @@ Codex performed this AI-assisted scope review on 2026-12-13. The findings below 
 
 After Formic Pro, review oxalic acid products separately by formulation and method. Focus on individual colonies and exclude bulk dispensing. Keep each addition outside the decision guide until its supporting rows are approved.
 
-Review candidates include Apivar, Apiguard, Formic Pro, VarroxSan, HopGuard 3, Api Life Var, Thymovar, Norroa and registered oxalic acid products for dribble or vapor use. Treat these as research leads. Verify the precise formulation behind each trade name. Leave unresolved candidates out of the published comparison and record the reason in the implementation PR.
+Review candidates include Apivar, Apiguard, Formic Pro, VarroxSan, HopGuard 3, Norroa and registered oxalic acid products for dribble or vapor use. Treat these as research leads. Verify the precise formulation behind each trade name. Leave unresolved candidates out of the published comparison and record the reason in the implementation PR.
+
+#### Future treatment reviews
+
+Deferred beyond the current release. Review each product’s US label, local registration and treatment guidance separately before adding it.
+
+- [ ] Api Life VAR
+- [ ] Thymovar
 
 Use [NC State Extension](https://content.ces.ncsu.edu/managing-varroa-mites-in-honey-bee-colonies) as a candidate second source for regional context. Verify the relevant passages before relying on them. Check labels and local status before release, annually and whenever sources change. Follow the [evidence review process](../.agents/skills/verify-beekeeping-sources/SKILL.md).
 

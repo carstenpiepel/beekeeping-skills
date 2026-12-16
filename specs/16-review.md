@@ -247,7 +247,7 @@ US individual colonies, EPA 87243-5. Codex checked the December 17, 2025 [EPA am
 
 ## Evidence gaps and release steps
 
-VarroxSan remains excluded under V1. Api Life Var, Thymovar and other oxalic acid products beyond the two Api-Bioxal formulations lack a complete paired label and local review here. No conclusion about their suitability follows from omission.
+VarroxSan remains excluded under V1. Api Life VAR and Thymovar are [deferred to a future release](16-varroa-treatment.md#future-treatment-reviews). Other oxalic acid products beyond the two Api-Bioxal formulations lack a complete paired label and local review here. No conclusion about their suitability follows from omission.
 
 Before promotion, hold if fewer than two verified options remain. Recheck any revised labels and state records. Move the entire approved guide folder into the plugin, replace the review banner and branch credit with the approved release attribution, update both manifests, guide versions, attribution links, README and changelog together, and replace the pending-state validator and test with an approved-package check. Follow [release checks](../CONTRIBUTING.md). A merge of this review copy alone does not deliver a new skill. Run `python validate.py` and `python -B -m unittest discover -s tests` to check the release and candidate separately.
 
