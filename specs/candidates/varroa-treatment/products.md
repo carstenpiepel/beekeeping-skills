@@ -1,4 +1,4 @@
-# Api-Bioxal, Apiguard, Apivar and Formic Pro
+# Api-Bioxal, Apiguard, Apivar, Formic Pro and HopGuard 3
 
 **Review copy.** Use only with the [decision guide](SKILL.md). Do not recommend use from this draft.
 
@@ -153,6 +153,20 @@ Expect some brood loss early in treatment. You may also see up to 1,200–1,500 
 
 Spent strips can remain after treatment ends. [FP]
 
+## HopGuard 3
+
+**When it fits.** HopGuard 3 (16% hop beta acids resin, EPA 61671-5, formerly 83623-2) can quickly reduce mites on adult bees. Favor times with little capped brood. With substantial capped brood, expect less control across the colony. [HGE] [HGB] [HG5]
+
+**Weather and ventilation.** Look for temperatures above 55°F and below 100°F. In high heat and humidity, choose another option if the beekeeper cannot fully open the entrance, remove any inner cover, open any screened bottom board and fit a rim or spacer under the lid. These steps help bees regulate heat and humidity. They do not extend the temperature range. [HG4] [HG5]
+
+**Honey and placement.** Supers can stay on. Harvest honey and wax only from supers. Treat only in brood chambers. For established colonies, use one strip per five frames covered with bees, up to two strips per brood chamber per application. The table gives one to four strips for 1–5, 6–10, 11–15 and 16–20 covered frames respectively. Check the chamber limit separately. For newly installed packages, the label describes one strip in the middle of the cluster within eight days of installation. [HG4] [HG5] [HG6]
+
+Strips must be wet and can be messy to handle. Unfold and hang them over brood frame top bars so they extend between frames in the cluster. Leave two intervening frames between a pair. Do not lay strips flat. HBHC warns that bees and brood touching strips can die. [HG4] [HGB]
+
+**Timing and rotation.** Plan for 14 days and remove strips by day 30 at the latest. During brood rearing and in fall, the timing directions describe back-to-back applications two weeks apart. For planning, these can form one treatment course. Count both applications toward the maximum of four per year. Recheck mite levels before considering another treatment. [HG5] [HG6]
+
+Rotate modes of action between courses where possible. The resistance section also calls for a different mode of action between applications. Grouping visits into one course does not resolve that tension. If the applicable directions are unclear, check with local Extension before scheduling repeats. [HG5] [HG6]
+
 ## Examples
 
 - **Installing a broodless package today.** Ask what the supplier applied, when, and what mite monitoring shows. Rule out spraying the package with Api-Bioxal today because the bees must be held for 72 hours afterward. If monitoring indicates treatment is needed and all other conditions are met, consider an in-hive Api-Bioxal dribble after installation, before brood is capped. [OP5] [OP6]
@@ -202,3 +216,9 @@ Checked 2026-12-14 by Codex. Carsten approved the cited interpretations on 2026-
 [AP4]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00001-20210715.pdf#page=4 "EPA 87243-1, Apivar, 2021-07-15, p. 4, precautions, directions and timing"
 [AP5]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00001-20210715.pdf#page=5 "EPA 87243-1, Apivar, 2021-07-15, p. 5, withholding, resistance and restrictions"
 [NC]: https://content.ces.ncsu.edu/managing-varroa-mites-in-honey-bee-colonies "NC State Extension, Managing Varroa Mites in Honey Bee Colonies, 2025-12-19, Apiguard, Apivar, Apistan and Checkmite+"
+
+[HGE]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives#:~:text=83623-2 "EPA, follow the HopGuard 3 link to registration details, Chemical and May 4, 2026 Transfer History"
+[HG4]: https://www3.epa.gov/pesticides/chem_search/ppls/083623-00002-20211202.pdf#page=4 "EPA HopGuard 3, 2021-12-02, p. 4, Colony and temperature"
+[HG5]: https://www3.epa.gov/pesticides/chem_search/ppls/083623-00002-20211202.pdf#page=5 "EPA HopGuard 3, 2021-12-02, p. 5, Application timing, Frames of Bees, Packaged Bees and Resistance Management"
+[HG6]: https://www3.epa.gov/pesticides/chem_search/ppls/083623-00002-20211202.pdf#page=6 "EPA HopGuard 3, 2021-12-02, p. 6, Resistance Management and Restrictions"
+[HGB]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=33 "HBHC, 9th ed., 2026, p. 33, HopGuard 3, Conditions for Use, Advantages, Disadvantages and Consideration"

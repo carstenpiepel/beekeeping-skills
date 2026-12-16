@@ -46,18 +46,31 @@ class TreatmentTests(unittest.TestCase):
         for detail in ("protective coveralls", "Chemical-resistant gloves", "Protective eyewear"):
             self.assertNotIn(detail, products)
 
+    def test_hopguard_course_and_ventilation(self):
+        rows = [row.split("|") for row in REVIEW.read_text().splitlines()
+                if re.match(r"^\| H[0-9]+ \|", row)]
+        self.assertEqual({r[1].strip() for r in rows if "· Approved" in r[4]},
+                         {f"H{i}" for i in range(1, 11)})
+        section = PRODUCTS.read_text().split("## HopGuard 3")[1].split("## Examples")[0]
+        for term in ("61671-5", "83623-2", "above 55°F and below 100°F",
+                     "fully open the entrance", "screened bottom board", "rim or spacer",
+                     "two strips per brood chamber", "14 days", "day 30", "two weeks apart",
+                     "one treatment course", "both applications", "four per year",
+                     "different mode of action between applications"):
+            self.assertIn(term, section)
+
     def test_formic_pro_scope(self):
         rows = [line for line in REVIEW.read_text().splitlines() if line.startswith("| F")]
         approved = {row.split("|")[1].strip() for row in rows if "· Approved" in row}
         self.assertTrue({f"F{i}" for i in range(1, 23)} <= approved)
-        body = PRODUCTS.read_text().split("## Formic Pro, EPA 75710-3")[1].split("## Examples")[0]
+        body = PRODUCTS.read_text().split("## Formic Pro, EPA 75710-3")[1].split("## HopGuard 3")[0]
         for term in ("10,000 bees", "50–85°F", "92°F", "day 10", "14-day", "20-day",
                      "honey supers", "mated replacement", "one full month", "in-hive feeding"):
             self.assertIn(term, body)
         self.assertNotIn("gloves", body)
 
     def test_formic_pro_preparation_precedes_both_regimens(self):
-        formic = PRODUCTS.read_text().split("## Formic Pro, EPA 75710-3")[1].split("## Examples")[0]
+        formic = PRODUCTS.read_text().split("## Formic Pro, EPA 75710-3")[1].split("## HopGuard 3")[0]
         common = formic.split("For the 14-day treatment")[0].split("For the 20-day treatment")[0]
         for text in (CANDIDATE.read_text(), common):
             for term in ("eco-paper wrap", "wick", "no additional spacer"):
