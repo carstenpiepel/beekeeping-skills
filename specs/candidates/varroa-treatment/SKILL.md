@@ -73,7 +73,7 @@ Verify all label requirements. Link to the complete label before use. Give PPE, 
 
 ## Sources
 
-Initial checks began 2026-12-14. See products.md for dates. New Formic Pro and Api-Bioxal powder citations await human review. Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
+Initial checks began 2026-12-14. See products.md for dates. Carsten approved both label updates on 2026-12-16. Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
 
 [EPA]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives "EPA Varroa product list, accessed 2026, introduction and entries"
 [STATE]: https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/product-registration "NCDA, Product Registration, accessed 2026, introduction"
