@@ -1,6 +1,6 @@
 # Spec 16 · How quickly does a treatment help?
 
-Research for TRT-3 and V10. Codex checked these passages on 2026-12-15. Human review is pending for every row. Keep the proposals outside the candidate. See [local eligibility and label review](16-review.md) for the separate publication checks, including V1 and the reopened powder rows. HopGuard 3 still needs a complete product and state review.
+Research for TRT-3 and V10. Codex checked these passages on 2026-12-15. Human decisions are recorded per row. Keep the proposals outside the candidate. See [local eligibility and label review](16-review.md) for the separate publication checks, including V1 and the reopened powder rows. HopGuard 3 and Norroa still need a complete product and state review.
 
 ## Decision to test
 
@@ -14,7 +14,7 @@ The studies below used different colonies, seasons, methods and observation inte
 
 | ID | Proposed interpretation | Evidence and limits | Human decision |
 | --- | --- | --- | --- |
-| K1 | Separate early mite fall, change in mites per 100 adult bees and full treatment duration. A large early drop alone cannot confirm control. | Supported. [Prouty et al., 2023, Experiment 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10699871/#:~:text=Seventy-two-hour%20mite%20fall) measured board counts over 72 hours and separately assessed infestation by washes before and after the series. [HBHC, pp. 10–12][monitor] covers monitoring. | Pending |
+| K1 | Separate early mite fall, change in mites per 100 adult bees and full treatment duration. A large early drop alone cannot confirm control. | Supported. [Prouty et al., 2023, Experiment 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10699871/#:~:text=Seventy-two-hour%20mite%20fall) measured board counts over 72 hours and separately assessed infestation by washes before and after the series. [HBHC, pp. 10–12][monitor] covers monitoring. | Carsten · 2026-12-15 · Approved |
 | K2 | Formic Pro can produce substantial early mite fall. In one trial the largest drop was during the first two days, especially with the two-strip start. | Supported for this trial. [Menzies et al., 2019, Fig. 1 and Discussion, pp. 43–44](https://www.acadianes.ca/journal/papers/menzies_19-5.pdf#page=4), Nova Scotia, NOD-funded. No significant difference in overall efficacy between the Formic Pro regimens. No reason to shorten either [US course][formic]. | Pending |
 | K3 | Api-Bioxal powder dribble showed early activity against exposed mites. | Supported. [Florida trial, Experiment 1, Fig. 2B][fl] found greater mite fall than untreated controls during the first 72 hours. Forty single-deep colonies with brood across four groups. No extrapolation to RTU. [US powder directions][powder] warn that mites under cappings escape control. | Pending |
 | K4 | Api-Bioxal powder vaporization also showed early activity against exposed mites. | Supported. [Same trial, Fig. 2B][fl], greater mite fall than untreated controls in the first 72 hours. The wash results followed a series. Neither a single-application clearance time nor a repeat schedule follows from the experiment. [US directions and resistance guidance][vapor]. | Pending |
@@ -32,6 +32,17 @@ The studies below used different colonies, seasons, methods and observation inte
 
 No specific overlap or sequence with HopGuard 3, Apivar or Apiguard was established in these sources. No universal prohibition inferred. Reassess a proposed pairing only with both applicable labels and evidence for that exact combination, timing and colony conditions. [Vita’s April 2026 VarroxSan FAQ, Q8](https://www.vita-europe.com/beehealth/wp-content/uploads/VarroxSan-FAQ-Apr-2026.pdf#page=2) discusses a separate strip strategy during honey flow. It does not substantiate adding vapor or dribble. Keep that strategy out of recommendations.
 
+## Norroa (US EPA 94614-4)
+
+| ID | Proposed interpretation | Evidence and limits | Human decision |
+| --- | --- | --- | --- |
+| K11 | Norroa suppresses mite reproduction over multiple weeks. It requires open brood and works best when mite levels are still low. Do not rely on it alone for rapid knockdown. | Supported. [EPA, May 12, 2026, pp. 4–5][nor4], Product Information, and [p. 7][nor7], exposure and Remarks. [HBHC, p. 36][norhb], Disadvantages and Considerations. No specific onset or guaranteed duration inferred. | Pending |
+| K12 | Separate urgent control from resistance management. Outside the optimal spring buildup or post-split timing, the label specifies another miticide alongside Norroa if mites are above threshold. Separately, rotate modes of action where possible. | Supported with limits. [EPA, p. 5][nor5], Product Information and Insect Resistance Management, and [p. 7][nor7], rotation. [HBHC, p. 36][norhb] describes a knockdown partner. Neither passage establishes a specific pairing, sequence or interval. Check both labels before considering compatibility. No inference about VarroxSan. | Pending |
+
+[nor4]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=4
+[nor5]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=5
+[nor7]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=7
+[norhb]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=36
 [monitor]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=10
 [fl]: https://pmc.ncbi.nlm.nih.gov/articles/PMC10699871/#:~:text=The%20dribble%20and%20vaporizer%20treatments
 [formic]: https://nodglobal.com/wp-content/uploads/2024/07/US-FP-PL-011.pdf#page=2

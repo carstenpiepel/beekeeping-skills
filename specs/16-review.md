@@ -162,7 +162,7 @@ Carsten
 
 ## Speed of action and treatment combinations
 
-[Review K1–K10](16-speed-review.md) before adding any speed comparison or combination guidance. The VarroxSan eligibility and Api-Bioxal replacement-label holds remain in effect.
+[Review K1–K12](16-speed-review.md) before adding any speed comparison or combination guidance. The VarroxSan eligibility and Api-Bioxal replacement-label holds remain in effect.
 
 ## Evidence gaps and release steps
 
