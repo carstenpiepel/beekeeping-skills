@@ -15,9 +15,6 @@ PRODUCTS = CANDIDATE.with_name("products.md")
 REVIEW = ROOT / "specs/16-review.md"
 
 
-WITHHELD = REVIEW.with_name("16-api-bioxal-review-only.md")
-
-
 class TreatmentTests(unittest.TestCase):
     def test_comparison(self):
         text = CANDIDATE.read_text() + PRODUCTS.read_text()
@@ -87,22 +84,21 @@ class TreatmentTests(unittest.TestCase):
             self.assertIn(term, example)
         self.assertRegex(REVIEW.read_text(), r"(?m)^\| F23 \| .* · Approved \|$")
 
-    def test_pending_label_review_blocks_candidate(self):
+    def test_api_bioxal_approved_and_varroxsan_withheld(self):
         rows = [row for row in REVIEW.read_text().splitlines() if row.startswith("| O")]
         self.assertEqual({row.split("|")[1].strip() for row in rows},
                          {f"O{i}" for i in range(1, 28)})
         for row in rows:
             decision = row.split("|")[-2].strip()
-            if decision.startswith("Pending"):
-                self.assertIn("20250624.pdf", row)
-            else:
-                self.assertIn("· Approved", decision)
+            self.assertIn("· Approved", decision)
         for guide in (CANDIDATE, PRODUCTS):
-            for term in ("Api-Bioxal", "73291-", "Installing a broodless package", "VarroxSan", "94413-3"):
+            for term in ("VarroxSan", "94413-3"):
                 self.assertNotIn(term, guide.read_text())
+        for label in ("073291-00002-20250624", "073291-00003-20260515"):
+            self.assertIn(label, PRODUCTS.read_text())
 
-    def test_withheld_api_bioxal_formulations(self):
-        section = WITHHELD.read_text().split("## Api-Bioxal decision")[1].split("## Examples")[0]
+    def test_api_bioxal_formulations(self):
+        section = PRODUCTS.read_text().split("## Api-Bioxal decision")[1].split("## Apiguard,")[0]
         common, methods = section.split("### Powder, EPA 73291-2")
         powder, rtu = methods.split("### RTU, EPA 73291-3")
         for term in ("capped brood", "monitoring", "rotation", "local Extension", "honey supers"):
@@ -116,7 +112,7 @@ class TreatmentTests(unittest.TestCase):
         self.assertNotIn("7 to 10 days", section)
 
     def test_package_installation_today(self):
-        examples = WITHHELD.read_text().split("## Examples")[1].split("## Sources")[0]
+        examples = PRODUCTS.read_text().split("## Examples")[1].split("## Sources")[0]
         example = next(line for line in examples.splitlines()
                        if line.startswith("- **Installing a broodless package today.**"))
         for term in ("supplier", "monitoring", "Rule out", "72 hours", "after installation",

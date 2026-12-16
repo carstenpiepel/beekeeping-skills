@@ -1,6 +1,6 @@
 # Spec 16 · How quickly does a treatment help?
 
-Research for TRT-3 and V10. Codex checked these passages on 2026-12-15. Human decisions are recorded per row. Keep the proposals outside the candidate. See [local eligibility and label review](16-review.md) for the separate publication checks, including V1 and the reopened powder rows. HopGuard 3 and Norroa still need a complete product and state review.
+Research for TRT-3 and V10. Codex checked these passages on 2026-12-15. Human decisions are recorded per row. Keep the proposals outside the candidate. See [local eligibility and label review](16-review.md) for the separate publication checks, including the open V1 question. HopGuard 3 and Norroa still need a complete product and state review.
 
 ## Decision to test
 
