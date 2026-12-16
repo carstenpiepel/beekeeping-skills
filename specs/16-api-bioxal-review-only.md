@@ -6,7 +6,9 @@ For [replacement-label review](16-review.md#oxalic-acid-review) only. Excluded f
 
 Confirm the EPA number and method first. Both products contain oxalic acid dihydrate. [OP3] [OR3] Use only when monitoring indicates a need. Both allow honey supers and exclude enclosed overwintering areas. Favor colonies with little or no brood. Ask about colony strength and winter conditions because dribbling can cause bee losses in weak colonies or poor overwintering conditions. [OP5] [OR4] [OR5]
 
-**When capped brood is present.** Mites under cappings escape treatment and brood may be harmed. Both labels discuss multiple applications several days apart to reach successive groups of emerging mites. They also advise rotation where possible and direct a change of mode of action between applications. Changing formulation or delivery method alone does not count as rotation. Consult state guidance and local Extension to reconcile these directions before proposing a schedule. [OP5] [OP6] [OR4] [OR5]
+**When capped brood is present.** Mites under cappings escape treatment and brood may be harmed. Both labels discuss multiple applications several days apart to reach successive groups of emerging mites. [OP5] [OR4]
+
+**Rotation.** Where possible, rotate modes of action between treatment courses. A treatment course may comprise multiple applications when explicitly supported by the applicable product label. Follow product-specific repeat-treatment and resistance-management directions. Switching between oxalic acid formulations or application methods does not constitute rotation. Both cited Api-Bioxal labels address changing modes of action between applications. Consult state guidance and local Extension to reconcile these directions before proposing a schedule. [OP5] [OP6] [OR4] [OR5]
 
 **Packages and swarms.** Assess mites promptly and ask what the supplier applied and when. If treatment is needed, favor the broodless window before capping to reduce the starting mite load. After another miticide, consider follow-up only if monitoring still indicates a need. Recheck brood and both labels before choosing a date. [OP5] [OR4] [OR5] [ONC]
 
