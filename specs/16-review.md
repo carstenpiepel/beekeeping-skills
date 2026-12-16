@@ -1,6 +1,15 @@
 # Spec 16 · Publication hold
 
-[Read the candidate](candidates/varroa-treatment/SKILL.md) alongside the [approved requirements](16-varroa-treatment.md). The candidate is outside the released plugin. Carsten approved the initial 28 interpretations and 22 Formic Pro items, including the [product instructions and examples](candidates/varroa-treatment/products.md). Release still requires a current label and registration check. Version 1.1.0 is proposed.
+[Read the candidate](candidates/varroa-treatment/SKILL.md) alongside the [approved requirements](16-varroa-treatment.md). The candidate is outside the released plugin. Version 1.1.0 is proposed. The decisions below apply to their original editions. The release checks here take precedence over the historical decisions for changed sources.
+
+## Release checks on 2026-12-16
+
+Codex compared the EPA documents. Both groups below are **pending maintainer review** under TRT-7. Keep the affected guidance and dependent examples outside the plugin until approved. Unrelated approvals stand.
+
+- **Api-Bioxal powder, EPA 73291-2** (powder portions of O1, O4–O18 and O24–O27). The [July 7, 2026 warning and PPE, p. 4](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=4) adds inhalation to the fatal hazard in the opening sentence. Review the new warning in the candidate. The comparison found no change to the respirators, [identity, p. 3](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=3), [restrictions and dribble, p. 5](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=5) or [package spray, vaporization and rotation, p. 6](https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=6) compared with June 2025. The separate RTU label is unaffected.
+- **Formic Pro, EPA 75710-3** (label evidence for F1, F3–F9, F11, F13–F16, F18–F22 and dependent example F23). The [December 1, 2023 notification, p. 1](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20231201.pdf#page=1) adds dosage information to the [packaging, p. 3](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20231201.pdf#page=3). The [directions and precautions, p. 9](https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20231201.pdf#page=9) still support the two strip schedules and the existing safety limits. No change proposed to the treatment advice.
+
+The [NC search][S] again showed Apiguard 79671-1, product 20060244, expiration year 2026. The weekly search limit prevented a fresh check of the other records. Retain their original dates and recheck before promotion. Confirm outstanding label histories for Norroa and Apivar 2.0 and recheck the manufacturer advisory. VarroxSan stays excluded while V1 is unresolved.
 
 ## Maintainer checklist
 

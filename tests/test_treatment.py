@@ -16,6 +16,14 @@ REVIEW = ROOT / "specs/16-review.md"
 
 
 class TreatmentTests(unittest.TestCase):
+    def test_revised_label_links(self):
+        for guide in (CANDIDATE, PRODUCTS):
+            self.assertIn("075710-00003-20231201.pdf#page=9", guide.read_text())
+        products = PRODUCTS.read_text()
+        self.assertIn("Fatal if swallowed or inhaled", products)
+        for page in range(3, 7):
+            self.assertIn(f"073291-00002-20260707.pdf#page={page}", products)
+
     def test_comparison(self):
         text = CANDIDATE.read_text() + PRODUCTS.read_text()
         for phrase in ("79671-1", "87243-1", "daily maximum", "60°F", "105°F",
@@ -141,7 +149,7 @@ class TreatmentTests(unittest.TestCase):
         for guide in (CANDIDATE, PRODUCTS):
             for term in ("VarroxSan", "94413-3"):
                 self.assertNotIn(term, guide.read_text())
-        for label in ("073291-00002-20250624", "073291-00003-20260515"):
+        for label in ("073291-00002-20260707", "073291-00003-20260515"):
             self.assertIn(label, PRODUCTS.read_text())
 
     def test_api_bioxal_formulations(self):

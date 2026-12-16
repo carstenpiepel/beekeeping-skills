@@ -77,7 +77,7 @@ Codex checked sources and Carsten approved interpretations on 2026-12-14 and 202
 
 [EPA]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives "EPA Varroa product list, accessed 2026, introduction and entries"
 [STATE]: https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/product-registration "NCDA, Product Registration, accessed 2026, introduction"
-[FP]: https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9 "EPA 75710-3, 2023-01-30, p. 9, Application"
+[FP]: https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20231201.pdf#page=9 "EPA 75710-3, 2023-12-01, p. 9, Application"
 [AG3]: https://www3.epa.gov/pesticides/chem_search/ppls/079671-00001-20240917.pdf#page=3 "EPA 79671-1, Apiguard, 2024-09-17, p. 3, precautions and PPE"
 [AG4]: https://www3.epa.gov/pesticides/chem_search/ppls/079671-00001-20240917.pdf#page=4 "EPA 79671-1, Apiguard, 2024-09-17, p. 4, general information and restrictions"
 [AG5]: https://www3.epa.gov/pesticides/chem_search/ppls/079671-00001-20240917.pdf#page=5 "EPA 79671-1, Apiguard, 2024-09-17, p. 5, aluminum trays and withdrawal"

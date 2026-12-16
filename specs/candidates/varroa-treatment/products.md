@@ -27,11 +27,13 @@ RTU also works best with little or no brood. Mites under cappings escape treatme
 
 ### Powder, EPA 73291-2
 
+**Powder safety.** The July 2026 label warns “Fatal if swallowed or inhaled.” Check the protective equipment for the intended method before choosing it. [OP4]
+
 **Dribble (97% powder).** Check for the required particulate respirator and other protective equipment. When considering oxalic acid dribble, weigh the risk of opening the hive below 40°F (4°C). A tightly clustered colony may also reduce treatment effectiveness. The 40°F caution does not establish a minimum temperature for vaporization. HBHC does not specify which method tight clustering affects. [OP4] [OH]
 
 For dribbling, dissolve 35 g in 1 L of prepared warm 1:1 sugar syrup (sugar by weight, water by volume). Use 5 mL per occupied space between frames across all brood boxes, up to **50 mL per colony**, including nucs and double deeps. [OP5]
 
-**Vaporization.** Outdoor colonies only. Check for a restricted lower entrance that admits the vaporizer and the ability to tape shut all upper entrances and cracks. A disposable N95 alone is insufficient. Verify the required respirator with acid gas cartridges and combination particulate filters, plus all other label precautions. The June 2025 label specifies 4.0 g per brood chamber. Resolve any package discrepancy before advising a dose. [OP4] [OP6]
+**Vaporization.** Outdoor colonies only. Check for a restricted lower entrance that admits the vaporizer and the ability to tape shut all upper entrances and cracks. A disposable N95 alone is insufficient. Verify the required respirator with acid gas cartridges and combination particulate filters, plus all other label precautions. The July 2026 label specifies 4.0 g per brood chamber. Resolve any package discrepancy before advising a dose. [OP4] [OP6]
 
 **Broodless package spray.** Check installation plans first. After spraying, hold the bees in a cool, darkened room for 72 hours before installation. This rules out spraying on installation day. [OP6]
 
@@ -222,10 +224,10 @@ The additional 14 days apply only when the bee cluster has moved away from the s
 
 ## Sources
 
-[OP3]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20250624.pdf#page=3 "EPA 73291-2, 2025-06-24, p. 3, active ingredient"
-[OP4]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20250624.pdf#page=4 "EPA 73291-2, 2025-06-24, p. 4, PPE"
-[OP5]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20250624.pdf#page=5 "EPA 73291-2, 2025-06-24, p. 5, Solution Method and use restrictions"
-[OP6]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20250624.pdf#page=6 "EPA 73291-2, 2025-06-24, p. 6, Package spray, vaporizer and resistance management"
+[OP3]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=3 "EPA 73291-2, 2026-07-07, p. 3, active ingredient"
+[OP4]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=4 "EPA 73291-2, 2026-07-07, p. 4, PPE"
+[OP5]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=5 "EPA 73291-2, 2026-07-07, p. 5, Solution Method and use restrictions"
+[OP6]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00002-20260707.pdf#page=6 "EPA 73291-2, 2026-07-07, p. 6, Package spray, vaporizer and resistance management"
 [OR3]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00003-20260515.pdf#page=3 "EPA 73291-3, 2026-05-15, p. 3, active ingredient"
 [OR4]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00003-20260515.pdf#page=4 "EPA 73291-3, 2026-05-15, p. 4, PPE and use restrictions"
 [OR5]: https://www3.epa.gov/pesticides/chem_search/ppls/073291-00003-20260515.pdf#page=5 "EPA 73291-3, 2026-05-15, p. 5, Application Method and resistance management"
@@ -236,7 +238,7 @@ The additional 14 days apply only when the bee cluster has moved away from the s
 Codex checked sources and Carsten approved interpretations on 2026-12-14 (Apiguard, original Apivar and Formic Pro), 2026-12-14 and 2026-12-15 (Api-Bioxal, including replacement-label checks on December 15), and 2026-12-15 (HopGuard 3, Norroa and Apivar 2.0). Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
 
 [FE]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives "EPA, US Varroa products, 2026, 75710-2 and 75710-3"
-[FP]: https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9 "EPA, Formic Pro, 2023-01-30, PDF p. 9, General Information through Post Application"
+[FP]: https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20231201.pdf#page=9 "EPA, Formic Pro, 2023-12-01, PDF p. 9, General Information through Post Application"
 [FO]: https://nodglobal.com/formic-pro-application/ "NOD, Application Options, both regimens, checked 2026-12-14"
 [FG]: https://nodglobal.com/wp-content/uploads/2025/09/USA-FormicPro-Guide_2024_DIGITAL.pdf#page=12 "NOD, US Formic Pro guide, 2024, p. 12, Formic Pro Safeguards Your Honey"
 [FH]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=27 "HBHC, June 2026, ninth edition, p. 27, Disadvantages"
