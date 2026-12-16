@@ -233,7 +233,7 @@ The additional 14 days apply only when the bee cluster has moved away from the s
 [OT]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=31 "HBHC, 9th ed., 2026, p. 31, Api-Bioxal RTU, Application"
 [ONC]: https://content.ces.ncsu.edu/oxalic-acid-for-the-control-of-varroa-mites "NC State Extension, Oxalic Acid for the Control of Varroa Mites, Dribble Method, checked 2026-12-14"
 
-Checked 2026-12-14 by Codex. Carsten approved the cited interpretations on 2026-12-14. Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
+Codex checked sources and Carsten approved interpretations on 2026-12-14 (Apiguard, original Apivar and Formic Pro), 2026-12-14 and 2026-12-15 (Api-Bioxal, including replacement-label checks on December 15), and 2026-12-15 (HopGuard 3, Norroa and Apivar 2.0). Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
 
 [FE]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives "EPA, US Varroa products, 2026, 75710-2 and 75710-3"
 [FP]: https://www3.epa.gov/pesticides/chem_search/ppls/075710-00003-20230130.pdf#page=9 "EPA, Formic Pro, 2023-01-30, PDF p. 9, General Information through Post Application"

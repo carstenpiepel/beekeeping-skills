@@ -73,7 +73,7 @@ Verify all label requirements. Link to the complete label before use. Give PPE, 
 
 ## Sources
 
-Checked 2026-12-14 by Codex. Carsten approved the cited interpretations on 2026-12-14. Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
+Codex checked sources and Carsten approved interpretations on 2026-12-14 and 2026-12-15. See products.md for review dates. Recheck annually and when evidence changes. Page numbers below refer to PDF pages.
 
 [EPA]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives "EPA Varroa product list, accessed 2026, introduction and entries"
 [STATE]: https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/product-registration "NCDA, Product Registration, accessed 2026, introduction"
