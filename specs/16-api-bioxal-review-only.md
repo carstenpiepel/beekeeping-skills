@@ -27,7 +27,7 @@ RTU also works best with little or no brood. Mites under cappings escape treatme
 
 ### Powder, EPA 73291-2
 
-**Dribble (97% powder).** Check for the required particulate respirator and other protective equipment. Weigh the risk of opening the hive below 40°F. This HBHC caution sets no vaporization cutoff. HBHC also flags possible reduced effectiveness in a tight cluster without specifying the method. [OP4] [OH]
+**Dribble (97% powder).** Check for the required particulate respirator and other protective equipment. When considering oxalic acid dribble, weigh the risk of opening the hive below 40°F (4°C). A tightly clustered colony may also reduce treatment effectiveness. The 40°F caution does not establish a minimum temperature for vaporization. HBHC does not specify which method tight clustering affects. [OP4] [OH]
 
 For dribbling, dissolve 35 g in 1 L of prepared warm 1:1 sugar syrup (sugar by weight, water by volume). Use 5 mL per occupied space between frames across all brood boxes, up to **50 mL per colony**, including nucs and double deeps. [OP5]
 
