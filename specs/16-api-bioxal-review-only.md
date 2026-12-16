@@ -4,7 +4,14 @@ For [replacement-label review](16-review.md#oxalic-acid-review) only. Excluded f
 
 ## Api-Bioxal decision
 
-Confirm the EPA number and method first. Both products contain oxalic acid dihydrate. [OP3] [OR3] Use only when monitoring indicates a need. Both allow honey supers and exclude enclosed overwintering areas. Favor colonies with little or no brood. Ask about colony strength and winter conditions because dribbling can cause bee losses in weak colonies or poor overwintering conditions. [OP5] [OR4] [OR5]
+Api-Bioxal is available in two distinct formulations.
+
+- **Api-Bioxal powder** (EPA 73291-2) — 97% oxalic acid dihydrate. [OP3]
+- **Api-Bioxal RTU Beehive Solution** (EPA 73291-3) — 6.2% oxalic acid dihydrate. [OR3]
+
+Each formulation has its own application instructions, dosage and safety requirements.
+
+Use only when monitoring indicates a need. Both allow honey supers and exclude enclosed overwintering areas. Favor colonies with little or no brood. Ask about colony strength and winter conditions because dribbling can cause bee losses in weak colonies or poor overwintering conditions. [OP5] [OR4] [OR5]
 
 **When capped brood is present.** Mites under cappings escape treatment and brood may be harmed. Both labels discuss multiple applications several days apart to reach successive groups of emerging mites. [OP5] [OR4]
 
