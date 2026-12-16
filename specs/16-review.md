@@ -164,9 +164,33 @@ Carsten
 
 [K1–K12](16-speed-review.md) and V10 are approved. The VarroxSan eligibility hold remains in effect.
 
+## HopGuard 3 review
+
+US individual colonies, including North Carolina. Codex checked the sources on 2026-12-15. Pending human review outside the candidate. One response can approve H1–H10 with exceptions by ID. The quick knockdown claim for mites on adult bees and lower effectiveness with substantial capped brood were approved in [K5](16-speed-review.md). No concurrent treatment inference.
+
+| ID | Proposed interpretation and limits | Original passage | Human decision |
+| --- | --- | --- | --- |
+| H1 | HopGuard 3 contains 16% hop beta acids resin. EPA lists Mann Lake, 61671-5, registered and not restricted use. The December 2, 2021 label carries the former number 83623-2. | [EPA product list][HE], follow 83623-2 to the product details, Chemical, Transfer History (May 4, 2026 from BetaTec) and Labels (latest listed). | Pending |
+| H2 | NC product 20200241, expiration year 2026. Recheck current eligibility before use. | [NPIRS][S], explicitly select North Carolina and search State Product Name HOPGUARD. One match, Mann Lake, 61671-5, neither restriction flag set. The old number returned no result for 2025 onward. No renewal inferred. | Pending |
+| H3 | Favor low-brood windows. The label gives a temperature range above 55°F and below 100°F. Neither endpoint is included. | [EPA p. 4][H4], Directions for Use, [p. 5][H5], Application timing, and [HBHC p. 33][HH]. [Mann Lake sales page][HM] mentions daytime above 50°F. Use the label range. No daily high, low or hourly rule inferred. | Pending |
+| H4 | Honey supers may stay on. Treat only in brood chambers. Harvest honey and wax only from supers, never from treated brood chambers. | [EPA p. 4][H4], Colony and honey flow. [HBHC p. 33][HH], Honey Supers. | Pending |
+| H5 | For established colonies use one strip per five bee-covered frames, up to two strips per brood chamber per application. The label table gives one, two, three or four strips for 1–5, 6–10, 11–15 or 16–20 covered frames respectively. Respect the chamber cap even when using the table. | [EPA p. 4][H4], Colony, [p. 5][H5], Frames of Bees table, [p. 6][H6], Restrictions. [HBHC p. 33][HH]. Do not extrapolate if the layout cannot meet both conditions. | Pending |
+| H6 | Unfold wet strips and hang over brood frame top bars so they extend between frames in the cluster. Space evenly with two intervening frames for a pair. Do not lay flat. | [EPA p. 4][H4], Colony, says both at least two and within two. Two meets both. [HBHC p. 33][HH], Application and Consideration, including wet strips. | Pending |
+| H7 | For a newly installed package the label gives a separate option of one strip in the middle of the cluster within eight days of installation. | [EPA p. 5][H5], Packaged Bees. No automatic need inferred. | Pending |
+| H8 | Plan a 14-day treatment and remove strips by day 30 at the latest. Count each application toward the limit of four per year. | [EPA p. 6][H6], Restrictions. [HBHC p. 33][HH], Application. | Pending |
+| H9 | The timing directions describe consecutive treatments two weeks apart during brood rearing and in fall, with an additional treatment if levels remain high. The same page also directs changing modes of action between applications. Flag both instructions and seek clarification before prescribing a repeat sequence. | [EPA p. 5][H5], Application timing and Resistance Management, [p. 6][H6], Extension and annual limit. [HBHC p. 33][HH] mentions consecutive treatments but does not reconcile the two passages. | Pending |
+| H10 | In high heat and humidity, check that the entrance can open fully, inner covers can be removed, screened bottoms opened where present, and a rim or spacer fitted under the lid. This does not extend the temperature range. | [EPA p. 5][H5], Spring-Summer. Check [p. 4][H4] for required protection including eye protection and waterproof gloves. [HBHC p. 33][HH] cautions about direct contact mortality in bees and brood. | Pending |
+
+[HE]: https://www.epa.gov/pollinator-protection/epa-registered-pesticide-products-approved-use-against-varroa-mites-bee-hives#:~:text=83623-2
+[H4]: https://www3.epa.gov/pesticides/chem_search/ppls/083623-00002-20211202.pdf#page=4
+[H5]: https://www3.epa.gov/pesticides/chem_search/ppls/083623-00002-20211202.pdf#page=5
+[H6]: https://www3.epa.gov/pesticides/chem_search/ppls/083623-00002-20211202.pdf#page=6
+[HH]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=33
+[HM]: https://www.mannlakeltd.com/feeding-medications/hopguard-3/
+
 ## Evidence gaps and release steps
 
-VarroxSan remains excluded under V1. HopGuard 3, Api Life Var, Thymovar, Norroa and other oxalic acid products beyond the two Api-Bioxal formulations lack a complete paired label and local review here. No conclusion about their suitability follows from omission.
+VarroxSan remains excluded under V1. HopGuard 3 awaits H1–H10 approval. Api Life Var, Thymovar, Norroa and other oxalic acid products beyond the two Api-Bioxal formulations lack a complete paired label and local review here. No conclusion about their suitability follows from omission.
 
 Before promotion, hold if fewer than two verified options remain. Recheck any revised labels and state records. Move the entire approved guide folder into the plugin, replace the review banner and branch credit with the approved release attribution, update both manifests, guide versions, attribution links, README and changelog together, and replace the pending-state validator and test with an approved-package check. Follow [release checks](../CONTRIBUTING.md). A merge of this review copy alone does not deliver a new skill. Run `python validate.py` and `python -B -m unittest discover -s tests` to check the release and candidate separately.
 
