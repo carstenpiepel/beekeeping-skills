@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+Adds [Varroa treatment choice and timing](plugins/beekeeping/skills/varroa-treatment/SKILL.md) and its bundled [product reference](plugins/beekeeping/skills/varroa-treatment/products.md). Monitoring guidance is unchanged.
+
+The [review record](specs/16-review.md) covers December 14–16, 2026. State registrations can change. Norroa and Apivar 2.0 label histories were unavailable. Confirm current state registration and applicable package directions before recommending a product. VarroxSan remains excluded.
+
 ## 1.0.0
 
 First standalone Varroa monitoring guide and shared marketplace plugin.

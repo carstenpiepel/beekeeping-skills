@@ -1,6 +1,6 @@
 # Api-Bioxal, Apiguard, Apivar, Apivar 2.0, Formic Pro, HopGuard 3 and Norroa
 
-**Review copy.** Use only with the [decision guide](SKILL.md). Do not recommend use from this draft.
+Use with the [decision guide](SKILL.md). The December 14–16, 2026 North Carolina checks are historical. Verify current registration in the beekeeper’s state and the applicable package label for each option. Withhold any option that cannot be verified.
 
 ## Api-Bioxal decision
 
@@ -111,6 +111,8 @@ Wait at least 14 days after removing the strips before placing honey supers back
 
 ## Apivar 2.0, EPA 87243-5
 
+**Check the label edition.** We reviewed the December 17, 2025 label. EPA label history was unavailable. Withhold this option until the applicable directions are confirmed for the package in hand. [AV3]
+
 **Which strips?** Apivar 2.0 contains 3.00% amitraz. Original Apivar (87243-1) contains 3.33%. Switching between them does not rotate active ingredients. Consider local amitraz resistance, favor suitable alternatives if resistance is suspected, and rotate modes of action where possible. [AV3] [AVO] [AV5] [AVH]
 
 **Does the calendar fit?** Treat only when the mite threshold is reached in spring or fall. Use at most once in spring and once in fall, twice per year total. Never use another Varroa treatment concurrently. Remove honey supers before starting and keep them off throughout treatment. All strips must come out before honey flow starts. [AV5] [AV6]
@@ -187,6 +189,8 @@ Rotate modes of action between courses where possible. The resistance section al
 
 ## Norroa
 
+**Check the label edition.** We reviewed the May 12, 2026 label. EPA label history was unavailable. Withhold this option until the applicable directions are confirmed for the package in hand. [NR3]
+
 These directions cover EPA 94614-4 only (0.31% vadescana, Group 35). Each 500 mL pouch contains 2 g of vadescana. [NR3]
 
 **Why open brood matters.** Bees carry Norroa into brood cells. Reproductive mites encounter it in the brood food, suppressing mite reproduction over several weeks. Favor spring buildup or the period after splitting colonies when food is available and mite levels are low. If a split has only capped brood, wait for open brood before considering Norroa. Assess any urgent need separately. A later window is before mite levels rebound. [NR4] [NR5] [NR7]
@@ -220,7 +224,7 @@ The additional 14 days apply only when the bee cluster has moved away from the s
 
 ## Credit
 
-© 2026 Beekeeping Skills contributors. [Review source](https://github.com/carstenpiepel/beekeeping-skills/tree/codex/implement-varroa-treatment/specs/candidates/varroa-treatment) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Third-party publications retain their own terms.
+© 2026 Beekeeping Skills contributors. [Original guide](https://github.com/carstenpiepel/beekeeping-skills/tree/v1.1.0/plugins/beekeeping/skills/varroa-treatment) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Third-party publications retain their own terms.
 
 ## Sources
 

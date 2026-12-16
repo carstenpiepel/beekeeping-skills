@@ -65,14 +65,18 @@ for folder in guides:
     allowed.add(folder / "SKILL.md")
     validate_guide(folder, version)
 
-# TRT-7. Review copies are checked separately and must never be distributed.
-candidate = root / "specs/candidates/varroa-treatment"
-check(not (plugin / "skills" / candidate.name).exists(),
-      "TRT-7: treatment guide awaiting release checks")
-validate_guide(candidate, "1.1.0")
-products = candidate / "products.md"
+treatment = plugin / "skills/varroa-treatment"
+check(treatment in guides and plugin / "skills/varroa-monitoring" in guides, "missing guide")
+products = treatment / "products.md"
+allowed.add(products)
 check(products.is_file() and not products.is_symlink(), products)
-check("(products.md)" in (candidate / "SKILL.md").read_text(), "missing product instructions link")
+entry = (treatment / "SKILL.md").read_text()
+reference = products.read_text()
+check("(products.md)" in entry and "(SKILL.md)" in reference, "broken product links")
+for document in (entry, reference):
+    check("**Draft" not in document and "**Review copy" not in document, "draft treatment guide")
+    check(f"/tree/v{version}/plugins/beekeeping/skills/varroa-treatment" in document,
+          "treatment attribution")
 
 for path in plugin.rglob("*"):
     check(not path.is_symlink() and (path.is_dir() or path in allowed), path)

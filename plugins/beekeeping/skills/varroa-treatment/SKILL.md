@@ -11,7 +11,7 @@ metadata:
 
 # Varroa treatment choice and timing
 
-**Draft. Withhold recommendations pending label and registration checks.**
+Check the current package label and local registration before recommending a product. [EPA] [STATE]
 
 ## Decision
 
@@ -69,7 +69,7 @@ Verify all label requirements. Link to the complete label before use. Give PPE, 
 
 ## Credit
 
-© 2026 Beekeeping Skills contributors. [Review source](https://github.com/carstenpiepel/beekeeping-skills/tree/codex/implement-varroa-treatment/specs/candidates/varroa-treatment) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Third-party publications retain their own terms.
+© 2026 Beekeeping Skills contributors. [Original guide](https://github.com/carstenpiepel/beekeeping-skills/tree/v1.1.0/plugins/beekeeping/skills/varroa-treatment) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Third-party publications retain their own terms.
 
 ## Sources
 
