@@ -218,9 +218,36 @@ US individual colonies, EPA 94614-4 only. Codex checked the stamped May 12, 2026
 [NR6]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=6
 [NR7]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=7
 
+## Apivar 2.0 review
+
+US individual colonies, EPA 87243-5. Codex checked the December 17, 2025 [EPA amendment][AV1], NC record, HBHC and manufacturer guidance on 2026-12-15. The EPA history link from NPIRS was unavailable. Recheck the applicable edition and manufacturer advisory before release. PDF page numbers include the acceptance letter. Review B1–B10 as a group with exceptions by ID. Keep outside the candidate pending human approval. Original Apivar rows A1–A9 remain separate.
+
+| ID | Proposed interpretation and limits | Original passage | Human decision |
+| --- | --- | --- | --- |
+| B1 | Apivar 2.0 is a sustained-release strip with 3.00% amitraz (87243-5). Original Apivar is 3.33% amitraz (87243-1). Use the directions for the exact product. Switching between them does not rotate active ingredients. | [EPA p. 3][AV3], Active Ingredient, [p. 4][AV4], Directions, and [original label p. 3][AVO]. [Véto-pharma][AVU], How Apivar 2.0 Differs. | Pending |
+| B2 | NPIRS listed APIVAR 2.0, Véto-Pharma SAS, NC product 20250339, expiration year 2026. Neither restriction flag was set. Recheck current eligibility. | [NPIRS][S], explicitly select North Carolina, clear other filters and search 87243-5. One result. No renewal inferred. | Pending |
+| B3 | Consider only when mites reach the treatment threshold in spring or fall. At most once each spring and once each fall, twice per year total. Never overlap with any other Varroa treatment. | [EPA p. 5][AV5], Directions, and [p. 6][AV6], Restrictions. [HBHC p. 20][AVH], Application. This also rules out a concurrent knockdown pairing. | Pending |
+| B4 | Leave strips at least 42 days. If brood is absent, removal is possible after 42 days. If brood is present, leave for 70 days. Remove by day 70 in all cases. If brood status is uncertain, allow room for 70 days when planning. | [EPA p. 5][AV5], brood-dependent duration and [p. 6][AV6], maximum. [HBHC p. 20][AVH] describes 6 and 10 weeks. Do not substitute the original 56-day maximum. | Pending |
+| B5 | Remove honey supers before starting. Keep them off throughout treatment and remove all strips before honey flow begins. Supers can return immediately after strip removal. Check the whole treatment fits before the expected flow. | [EPA pp. 5–6][AV5], Withholding period and Restrictions. [HBHC p. 20][AVH], Honey Supers. The shared eight-week planning note is too short for a 70-day course. | Pending |
+| B6 | Count frames covered with bees separately in each brood chamber. For up to 5, 6–10, 11–15 or 16 or more frames of bees use 1, 2, 3 or 4 individual strips respectively. Separate connected pairs before counting and placing strips. | [EPA p. 4][AV4], FoB table, [p. 5][AV5], separation. [Manufacturer update][AVU], What Beekeepers Can Do Now, warns of unintended double dosing. | Pending |
+| B7 | Use strips within one month of opening. Hang in the brood area or cluster with two or more frames between strips and access on both sides. At midpoint check contact, reposition if needed and scrape off deposits. Never reuse strips. | [EPA pp. 4–5][AV4], Directions. Midpoint maintenance is recommended. [HBHC p. 20][AVH], Application and Consideration. Check label-specific chemical-resistant gloves and other PPE for feasibility. | Pending |
+| B8 | Expect earlier mite drop than with original Apivar during the first three weeks. Do not promise immediate control, infer success from initial mite fall or shorten treatment. | [Véto-pharma][AVU], How Apivar 2.0 Differs, manufacturer comparison. [HBHC p. 20][AVH], Advantages. See [K1 and K6](16-speed-review.md). No hour cutoff or independent efficacy estimate. | Pending |
+| B9 | Account for local amitraz resistance, favor suitable alternatives if resistance is suspected, rotate modes of action where possible and monitor after treatment. | [EPA pp. 5–6][AV5], Resistance management. [HBHC p. 20][AVH], Disadvantages. [NC State][C] discourages Apivar but does not specifically assess 2.0. No inference that the new formulation overcomes resistance or always fails. | Pending |
+| B10 | No numeric temperature cutoff identified. During heat and humidity pay particular attention to ventilation. Monitor closely in the first hours and days and report unexpected effects. Reduced adult populations and absconding have been reported after treatment. Cause and frequency remain unresolved. | [Manufacturer US update][AVU], October 19, 2026, Key Points and What Beekeepers Can Do Now. [Oliver, October 18, 2026][AVR], Conclusion, reviews company data. [HBHC p. 20][AVH], Temperature. Precautions are manufacturer advice. No causal claim or fixed heat limit. | Pending |
+
+[AVH]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=20
+[AVU]: https://www.veto-pharma.com/beekeeping-products/apivar-2-0-update-for-us-beekeepers/
+[AVR]: https://scientificbeekeeping.com/apivar-2-0-adverse-effects/
+[AVO]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00001-20210715.pdf#page=3
+[AV1]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00005-20251217.pdf#page=1
+[AV3]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00005-20251217.pdf#page=3
+[AV4]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00005-20251217.pdf#page=4
+[AV5]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00005-20251217.pdf#page=5
+[AV6]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00005-20251217.pdf#page=6
+
 ## Evidence gaps and release steps
 
-VarroxSan remains excluded under V1. Api Life Var, Thymovar and other oxalic acid products beyond the two Api-Bioxal formulations lack a complete paired label and local review here. No conclusion about their suitability follows from omission.
+VarroxSan remains excluded under V1. Apivar 2.0 awaits B1–B10 approval. Api Life Var, Thymovar and other oxalic acid products beyond the two Api-Bioxal formulations lack a complete paired label and local review here. No conclusion about their suitability follows from omission.
 
 Before promotion, hold if fewer than two verified options remain. Recheck any revised labels and state records. Move the entire approved guide folder into the plugin, replace the review banner and branch credit with the approved release attribution, update both manifests, guide versions, attribution links, README and changelog together, and replace the pending-state validator and test with an approved-package check. Follow [release checks](../CONTRIBUTING.md). A merge of this review copy alone does not deliver a new skill. Run `python validate.py` and `python -B -m unittest discover -s tests` to check the release and candidate separately.
 
