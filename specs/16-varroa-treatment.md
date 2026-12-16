@@ -42,6 +42,10 @@ Establish country and state, product, formulation, registration number and metho
 
 Compare at least two verified alternatives in the guide. For each relevant option distinguish **fits**, **conflicts** and **needs confirmation**. Explain the deciding facts and what could change the result. Consider colony strength, brood, hive setup, prior treatments, active ingredients, season and forecast where relevant. Separate label constraints from evidence about effectiveness and from preferences such as fewer visits. Preserve legitimate differences of opinion. If no option fits, explain the conflicts and suggest prompt local help.
 
+#### Speed of action and combinations (proposed, pending review)
+
+When rapid reduction matters, compare evidence for early effects on exposed mites separately from the full course, effects on mites in capped brood and measured changes in infestation. Explain which outcome was measured and when. Never infer a safe infestation level from the initial drop. Evaluate concurrent and sequential use separately. See the [evidence and verification checklist](16-speed-review.md).
+
 ### TRT-4. Check the whole calendar
 
 Use the proposed start, forecast with units and coverage dates, current and planned honey supers, intended harvest and ability to return. Check each label’s exact temperature measure, boundary conditions and applicable days, treatment duration, removal, repeat limits and any waiting intervals. Keep super placement and harvest separate. Show how dates were derived. Mark uncertain windows conditional and identify when to recheck. Never extrapolate a short forecast or resolve a conflict by shortening a course.
