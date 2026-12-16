@@ -11,7 +11,9 @@ Api-Bioxal is available in two distinct formulations.
 
 Each formulation has its own application instructions, dosage and safety requirements.
 
-Use only when monitoring indicates a need. Both formulations exclude enclosed overwintering areas. Ask about colony strength and winter conditions because dribbling can cause bee losses in weak colonies or poor overwintering conditions. [OP5] [OR4] [OR5]
+Use only when monitoring indicates a need. Both formulations exclude enclosed overwintering areas. [OP5] [OR4]
+
+**Dribbling either formulation.** In weak colonies or under unfavorable overwintering conditions, dribbling Api-Bioxal may cause bee mortality or winter losses. Consider this risk even when the colony is broodless. [OP5] [OR5]
 
 **Honey supers.** Honey supers may remain on the hive when applying Api-Bioxal 97% by dribble or vaporization. Assess capped brood separately when determining treatment suitability. [OP5] RTU also allows honey supers to remain on the hive. [OR5]
 
