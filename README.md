@@ -8,6 +8,10 @@ Ask about an observation from a notebook, spreadsheet or inspection record. Each
 
 ## Beekeeping approach
 
+These skills are for hobbyists and sideline beekeepers who manage a small number of colonies individually. We focus on decisions you can make at a single hive with your own observations, equipment and time for return visits.
+
+Our examples generally assume Langstroth hives or equivalent equipment. Many examples draw on North Carolina conditions and NC State Extension guidance. Tell the assistant where you keep bees and how your hive is set up so it can account for local seasons, regulations and equipment differences.
+
 For now, these skills cover conventional beekeeping and animal husbandry. We assume the beekeeper actively monitors and manages Varroa and feeds colonies when needed. The current release covers Varroa monitoring. Feeding guidance is planned.
 
 For a quick refresher, see [Honey bee development](references/honey-bee-development.md). It explains how to count from egg laying to adult emergence for workers, drones and queens. The [research library](references/README.md) also links to the University of Guelph and University of Florida beekeeping programs. These resources live in the repository, outside the installed plugin.

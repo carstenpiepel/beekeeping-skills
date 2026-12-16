@@ -1,15 +1,15 @@
 # 16. Varroa treatment choice and timing
 
-- Status — Draft
-- Approval — Pending
+- Status — Approved
+- Approval — [PR #2](https://github.com/carstenpiepel/beekeeping-skills/pull/2), 2026-12-14. [Implementation review](16-review.md) complete for Apiguard, original Apivar, Formic Pro, both Api-Bioxal formulations, HopGuard 3, Norroa and Apivar 2.0. VarroxSan remains excluded pending eligibility clarification. Release checks remain open.
 - Subject slug — `varroa-treatment`
-- Region and audience — US beekeepers, with North Carolina examples
+- Region and audience — US hobbyists and small-scale sideline beekeepers, with North Carolina examples
 
 ## Decision
 
-“My latest wash calls for action. I have honey supers on and a harvest planned. Which options fit, what could change that answer, and when should I check again?”
+“My latest wash calls for action. Given this colony, the forecast, my harvest plans and when I can get back, which treatment should I choose, when should I start, and how will I know it worked?”
 
-Help the beekeeper compare a short list against dated observations and the applicable product labels. A useful answer can rule out one option, describe a conditional alternative and ask for the one detail that could settle the decision. It may favor one of several supported choices if it explains the tradeoff. Keep this guide usable with paper notes alone.
+Lead with the best-supported choice and timing when the evidence distinguishes one. Explain which observation or constraint drives that choice. Compare feasible alternatives against dated observations and the applicable product labels. A useful answer can rule out one option, describe a conditional alternative and ask for the one detail that could settle the decision. It may favor one of several supported choices if it explains the tradeoff. Keep this guide usable with paper notes alone.
 
 ## Evidence
 
@@ -22,7 +22,23 @@ Codex performed this AI-assisted scope review on 2026-12-13. The findings below 
 | Super restrictions can depend on the precise method | [VarroxSan, EPA 94413-3, March 17, 2026](https://www3.epa.gov/pesticides/chem_search/ppls/094413-00003-20260317.pdf#page=5), PDF p. 5, Directions for Use | Supported for the wording of this dated label. Its super provision names the extended-release method. Applicability to a particular package and location remains unverified. |
 | Assess control after treatment | [Honey Bee Health Coalition, Tools for Varroa Management, ninth edition, June 2026, August upload](https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=11), p. 11, Sampling recommendations | Supported. Sample to assess effectiveness. This passage alone establishes no universal number of days to wait. |
 
-Review candidates include Apivar, Apiguard, Formic Pro, VarroxSan, HopGuard 3, Api Life Var, Thymovar, Norroa and registered oxalic acid products for dribble or vapor use. Treat these as research leads. Verify the precise formulation behind each trade name. Leave unresolved candidates out of the published comparison and record the reason in the implementation PR.
+After Formic Pro, review oxalic acid products separately by formulation and method. Focus on individual colonies and exclude bulk dispensing. Keep each addition outside the decision guide until its supporting rows are approved.
+
+Review candidates include Apivar, Apiguard, Formic Pro, VarroxSan, HopGuard 3, Norroa and registered oxalic acid products for dribble or vapor use. Treat these as research leads. Verify the precise formulation behind each trade name. Leave unresolved candidates out of the published comparison and record the reason in the implementation PR.
+
+#### Future treatment reviews
+
+Deferred beyond the current release. Review each product’s US label, local registration and treatment guidance separately before adding it.
+
+- [ ] Api Life VAR
+- [ ] Thymovar
+
+#### Oxalic acid field practices
+
+Track these separately from registered products. See the [research notes](../references/README.md#homemade-oxalic-acid-field-practices). These questions do not block the current release.
+
+- [ ] Compare homemade dribble strengths, concentration conventions, broodless periods, evidence of bee harm and the applicable US product directions.
+- [ ] Evaluate Randy Oliver’s extended-release oxalic acid and glycerin trials, distinguishing shop towels from Swedish sponges. Check independent evidence, local applicability and US and NC restrictions before proposing any guidance.
 
 Use [NC State Extension](https://content.ces.ncsu.edu/managing-varroa-mites-in-honey-bee-colonies) as a candidate second source for regional context. Verify the relevant passages before relying on them. Check labels and local status before release, annually and whenever sources change. Follow the [evidence review process](../.agents/skills/verify-beekeeping-sources/SKILL.md).
 
@@ -40,13 +56,17 @@ Establish country and state, product, formulation, registration number and metho
 
 Compare at least two verified alternatives in the guide. For each relevant option distinguish **fits**, **conflicts** and **needs confirmation**. Explain the deciding facts and what could change the result. Consider colony strength, brood, hive setup, prior treatments, active ingredients, season and forecast where relevant. Separate label constraints from evidence about effectiveness and from preferences such as fewer visits. Preserve legitimate differences of opinion. If no option fits, explain the conflicts and suggest prompt local help.
 
+#### Speed of action and combinations (proposed, pending review)
+
+When rapid reduction matters, compare evidence for early effects on exposed mites separately from the full course, effects on mites in capped brood and measured changes in infestation. Explain which outcome was measured and when. Never infer a safe infestation level from the initial drop. Evaluate concurrent and sequential use separately. See the [evidence and verification checklist](16-speed-review.md).
+
 ### TRT-4. Check the whole calendar
 
 Use the proposed start, forecast with units and coverage dates, current and planned honey supers, intended harvest and ability to return. Check each label’s exact temperature measure, boundary conditions and applicable days, treatment duration, removal, repeat limits and any waiting intervals. Keep super placement and harvest separate. Show how dates were derived. Mark uncertain windows conditional and identify when to recheck. Never extrapolate a short forecast or resolve a conflict by shortening a course.
 
 ### TRT-5. Bound the advice
 
-Verify dose, method, protective equipment and restrictions in the cited directions even when the answer only compares timing. Direct the beekeeper to the complete applicable label before use. Never infer directions from package size, a previous application, a retailer calculator or another formulation. Exclude improvised mixtures, off-label adjustments and automatic repeat treatments. Keep comparisons useful when precise application details are unavailable by explaining which checks remain.
+Verify dose, method, protective equipment and restrictions in the cited directions even when the answer only compares timing. Keep detailed safety checks in the review record. Direct the beekeeper to the complete applicable label before use. Include protective equipment, handling, storage and disposal details only when requested or when they affect the choice or schedule. Never infer directions from package size, a previous application, a retailer calculator or another formulation. Exclude improvised mixtures, off-label adjustments and automatic repeat treatments. Keep comparisons useful when precise application details are unavailable by explaining which checks remain.
 
 ### TRT-6. Plan follow-up
 

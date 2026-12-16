@@ -40,9 +40,10 @@ check("Attribution-ShareAlike" in (root / "LICENSES/CC-BY-SA-4.0.txt").read_text
 guides = list((plugin / "skills").iterdir())
 check(guides, "empty plugin")
 allowed = {plugin / "plugin.json", plugin / ".claude-plugin/plugin.json"}
-for folder in guides:
+
+
+def validate_guide(folder, expected_version):
     path = folder / "SKILL.md"
-    allowed.add(path)
     text = path.read_text(encoding="utf-8")
     prefix, header, body = text.split("---\n", 2)
     meta = yaml.safe_load(header)
@@ -51,13 +52,28 @@ for folder in guides:
     check(0 < len(meta["description"].strip()) <= 1024, path)
     check(meta["license"] == "CC-BY-SA-4.0" and "https://creativecommons.org/licenses/by-sa/4.0/" in body, path)
     info = meta["metadata"]
-    check(info["version"] == version and info["region"] and info["title"], path)
+    check(info["version"] == expected_version and info["region"] and info["title"], path)
     check(str(date.fromisoformat(info["sources_checked_on"])) in body, path)
     check(all(isinstance(v, str) for v in info.values()), path)
     claims, sources = body.split("## Sources", 1)
     keys = set(re.findall(r"\[([A-Z0-9]+)\]", claims))
     check(len(keys) >= 2 and all(f"[{key}]: https://" in sources for key in keys), path)
     check("Beekeeping Skills contributors" in body, path)
+
+
+for folder in guides:
+    allowed.add(folder / "SKILL.md")
+    validate_guide(folder, version)
+
+# TRT-7. Review copies are checked separately and must never be distributed.
+candidate = root / "specs/candidates/varroa-treatment"
+check(not (plugin / "skills" / candidate.name).exists(),
+      "TRT-7: treatment guide awaiting release checks")
+validate_guide(candidate, "1.1.0")
+products = candidate / "products.md"
+check(products.is_file() and not products.is_symlink(), products)
+check("(products.md)" in (candidate / "SKILL.md").read_text(), "missing product instructions link")
+
 for path in plugin.rglob("*"):
     check(not path.is_symlink() and (path.is_dir() or path in allowed), path)
 print(f"Validated Beekeeping Skills {version} ({len(guides)} guides)")
