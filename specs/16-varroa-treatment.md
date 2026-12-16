@@ -33,6 +33,13 @@ Deferred beyond the current release. Review each product’s US label, local reg
 - [ ] Api Life VAR
 - [ ] Thymovar
 
+#### Oxalic acid field practices
+
+Track these separately from registered products. See the [research notes](../references/README.md#homemade-oxalic-acid-field-practices). These questions do not block the current release.
+
+- [ ] Compare homemade dribble strengths, concentration conventions, broodless periods, evidence of bee harm and the applicable US product directions.
+- [ ] Evaluate Randy Oliver’s extended-release oxalic acid and glycerin trials, distinguishing shop towels from Swedish sponges. Check independent evidence, local applicability and US and NC restrictions before proposing any guidance.
+
 Use [NC State Extension](https://content.ces.ncsu.edu/managing-varroa-mites-in-honey-bee-colonies) as a candidate second source for regional context. Verify the relevant passages before relying on them. Check labels and local status before release, annually and whenever sources change. Follow the [evidence review process](../.agents/skills/verify-beekeeping-sources/SKILL.md).
 
 ## Requirements
