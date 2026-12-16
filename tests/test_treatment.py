@@ -46,6 +46,24 @@ class TreatmentTests(unittest.TestCase):
         for detail in ("protective coveralls", "Chemical-resistant gloves", "Protective eyewear"):
             self.assertNotIn(detail, products)
 
+    def test_apivar_formulations_have_distinct_timing(self):
+        rows = [row.split("|") for row in REVIEW.read_text().splitlines()
+                if re.match(r"^\| B[0-9]+ \|", row)]
+        self.assertEqual({r[1].strip() for r in rows if "· Approved" in r[4]},
+                         {f"B{i}" for i in range(1, 11)})
+        section = PRODUCTS.read_text().split("## Apivar, EPA 87243-1")[1].split("## Formic Pro,")[0]
+        original, updated = section.split("## Apivar 2.0, EPA 87243-5")
+        self.assertIn("56 days", original)
+        self.assertIn("Wait at least 14 days", original)
+        self.assertNotIn("70 days", original)
+        for term in ("3.00%", "one month", "Separate connected strips", "42 days",
+                     "With brood present, leave them for 70 days", "before honey flow",
+                     "immediately after strip removal", "concurrently", "absconding",
+                     "ventilation", "amitraz resistance", "[AVU]"):
+            self.assertIn(term, updated)
+        self.assertNotIn("56 days", updated)
+        self.assertNotIn("14 days", updated)
+
     def test_norroa_decision_and_placement(self):
         rows = [row.split("|") for row in REVIEW.read_text().splitlines()
                 if re.match(r"^\| N[0-9]+ \|", row)]

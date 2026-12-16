@@ -43,11 +43,11 @@ Monitor mite levels following treatment to assess effectiveness. If resistance i
 
 ### Resistance and residues
 
-NC State Extension currently recommends against using Apivar (amitraz) because of documented Varroa mite resistance and reduced treatment effectiveness. [NC]
+NC State Extension currently recommends against using Apivar (amitraz) because of documented Varroa mite resistance and reduced treatment effectiveness. This source does not assess Apivar 2.0 separately. [NC]
 
 Amitraz resistance is a growing concern in US beekeeping. Research investigating the severe winter losses of 2024–2025 found resistance-associated genetic markers in every mite sampled from five commercial operations. [RL]
 
-Treatment effectiveness can still vary among apiaries. Do not assume Apivar will provide adequate control. Verify effectiveness through post-treatment mite monitoring. [R] [RF] Favor suitable alternatives even when Apivar fits the treatment schedule. [NC]
+Treatment effectiveness can still vary among apiaries. Do not assume Apivar will provide adequate control. Verify effectiveness through post-treatment mite monitoring. [R] [RF] Favor suitable alternatives even when original Apivar fits the treatment schedule. [NC]
 
 CheckMite+ (coumaphos) is an organophosphate pesticide whose residues can accumulate in beeswax and harm bees at high concentrations. Widespread mite resistance has also been reported. Consistent with NC State Extension guidance, this skill recommends against its use. [NC] [HR]
 

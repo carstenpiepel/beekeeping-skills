@@ -1,4 +1,4 @@
-# Api-Bioxal, Apiguard, Apivar, Formic Pro, HopGuard 3 and Norroa
+# Api-Bioxal, Apiguard, Apivar, Apivar 2.0, Formic Pro, HopGuard 3 and Norroa
 
 **Review copy.** Use only with the [decision guide](SKILL.md). Do not recommend use from this draft.
 
@@ -107,6 +107,22 @@ Remove all Apivar strips at least two weeks before the anticipated start of the 
 
 Wait at least 14 days after removing the strips before placing honey supers back on the hive. Calculate this waiting period from the actual removal date, including any treatment extension. This interval alone cannot establish a harvest date. [AP5]
 
+## Apivar 2.0, EPA 87243-5
+
+**Which strips?** Apivar 2.0 contains 3.00% amitraz. Original Apivar (87243-1) contains 3.33%. Switching between them does not rotate active ingredients. Consider local amitraz resistance, favor suitable alternatives if resistance is suspected, and rotate modes of action where possible. [AV3] [AVO] [AV5] [AVH]
+
+**Does the calendar fit?** Treat only when the mite threshold is reached in spring or fall. Use at most once in spring and once in fall, twice per year total. Never use another Varroa treatment concurrently. Remove honey supers before starting and keep them off throughout treatment. All strips must come out before honey flow starts. [AV5] [AV6]
+
+Leave strips in for at least 42 days. With no brood, they can come out after 42 days. With brood present, leave them for 70 days. Remove by day 70 in all cases. If brood status is uncertain, allow 70 days when planning. Honey supers can return immediately after strip removal. [AV5] [AV6]
+
+**Strip count and contact.** Use within one month of opening. Separate connected strips before counting to prevent double dosing. In each brood chamber count frames covered with bees. Use one individual strip for up to five frames, two for 6–10, three for 11–15 and four for 16 or more. [AV4] [AV5] [AVU]
+
+Hang strips in the brood area or cluster with at least two frames between strips and bee access on both sides. Check midway, reposition as needed and scrape off wax, propolis and honey deposits. Never reuse strips. [AV5]
+
+**Early monitoring.** Véto-pharma reported reduced adult populations and absconding after treatment in some colonies. Its October 2026 update established neither the cause nor the frequency. No numeric temperature limit is listed. Pay attention to ventilation, especially in hot, humid weather. Watch closely during the first hours and days and report unexpected effects to the manufacturer. [AVU] [AVH]
+
+Véto-pharma reports greater mite fall during the first three weeks than with original Apivar. Do not promise immediate control or shorten treatment based on early mite fall. Monitor infestation after treatment to check effectiveness. [AVU] [AVH] [AV5] [AV6]
+
 ## Formic Pro, EPA 75710-3
 
 US Formic Pro contains 42.25% formic acid, EPA Reg. No. 75710-3. Mite-Away Quick Strips is a separate product (75710-2). Do not transfer directions between them. [FE]
@@ -190,7 +206,7 @@ These directions cover EPA 94614-4 only (0.31% vadescana, Group 35). Each 500 mL
 - **Formic Pro, June 1, NC.** Treatment is warranted, substantial capped brood is present and honey supers will stay on. You cannot return June 11. If all other conditions are met, favor the 14-day regimen. It targets mites under cappings and fits your schedule. The 20-day regimen requires a strip change on June 11. The weather exception does not cover scheduling conflicts. [FP] [FO]
 - **September 1, NC. Harvest planned for September 10.** Neither Apiguard nor Apivar can be started on September 1 while surplus honey supers remain on the hive. Reassess treatment options after harvest and super removal. If mite levels warrant immediate intervention, seek suitable alternatives promptly rather than waiting until September 10. [AG4] [AP5]
 - **Apiguard, September 1, supers off, flow over.** The standard 50 g schedule puts tray replacement on September 15. A forecast through September 3 leaves later temperatures uncertain. Check the trend before starting and consider the reduced-dose option if temperatures are expected to exceed 77°F. If heat arrives unexpectedly, maintain ventilation, watch the colony and reassess before the next application. Ask the manufacturer before changing regimens mid-treatment. [AG4] [AG5] [V]
-- **Apivar, September 1, supers off, flow over.** NC State advises against Apivar. This example illustrates label timing only. [NC]
+- **Original Apivar (87243-1), September 1, supers off, flow over.** NC State advises against Apivar. This example illustrates label timing only. [NC]
 
 | Event | Standard | Extended |
 | --- | --- | --- |
@@ -245,3 +261,10 @@ Checked 2026-12-14 by Codex. Carsten approved the cited interpretations on 2026-
 [NR7]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=7 "EPA 94614-4, 2026-05-12, PDF p. 7, Placement, Remarks and Use Restrictions"
 [NRH]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=36 "HBHC, 9th ed., 2026, p. 36, Norroa"
 [NRM]: https://www.mannlakeltd.com/varroa-mite/norroa/#:~:text=Pro%20tip "Mann Lake, Norroa, Pro tip, checked 2026-12-15"
+[AVO]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00001-20210715.pdf#page=3 "EPA 87243-1, 2021-07-15, p. 3, active ingredient"
+[AV3]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00005-20251217.pdf#page=3 "EPA 87243-5, 2025-12-17, PDF p. 3, Active ingredient"
+[AV4]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00005-20251217.pdf#page=4 "EPA 87243-5, 2025-12-17, PDF p. 4, Directions and frames of bees table"
+[AV5]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00005-20251217.pdf#page=5 "EPA 87243-5, 2025-12-17, PDF p. 5, Placement, timing, withholding and resistance"
+[AV6]: https://www3.epa.gov/pesticides/chem_search/ppls/087243-00005-20251217.pdf#page=6 "EPA 87243-5, 2025-12-17, PDF p. 6, Resistance and restrictions"
+[AVH]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=20 "HBHC, 9th ed., 2026, p. 20, Apivar and Apivar 2.0"
+[AVU]: https://www.veto-pharma.com/beekeeping-products/apivar-2-0-update-for-us-beekeepers/ "Véto-pharma US update, 2026-10-19, What Beekeepers Can Do Now and How Apivar 2.0 Differs"
