@@ -11,9 +11,11 @@ Api-Bioxal is available in two distinct formulations.
 
 Each formulation has its own application instructions, dosage and safety requirements.
 
-Use only when monitoring indicates a need. Both allow honey supers and exclude enclosed overwintering areas. Favor colonies with little or no brood. Ask about colony strength and winter conditions because dribbling can cause bee losses in weak colonies or poor overwintering conditions. [OP5] [OR4] [OR5]
+Use only when monitoring indicates a need. Both allow honey supers and exclude enclosed overwintering areas. Ask about colony strength and winter conditions because dribbling can cause bee losses in weak colonies or poor overwintering conditions. [OP5] [OR4] [OR5]
 
-**When capped brood is present.** Mites under cappings escape treatment and brood may be harmed. Both labels discuss multiple applications several days apart to reach successive groups of emerging mites. [OP5] [OR4]
+**Brood status.** Api-Bioxal 97% is best suited to colonies with little or no brood. Neither dribbling nor vaporization controls mites inside capped cells. Oxalic acid may also harm developing brood. When capped brood is present, multiple applications may be necessary to target successive groups of emerging mites. Consult state guidance and local Extension for appropriate application practices. [OP5]
+
+RTU also works best with little or no brood. Mites under cappings escape treatment and brood may be harmed. The RTU label discusses multiple treatments several days apart when capped brood is present. [OR4] [OR5]
 
 **Rotation.** Where possible, rotate modes of action between treatment courses. A treatment course may comprise multiple applications when explicitly supported by the applicable product label. Follow product-specific repeat-treatment and resistance-management directions. Switching between oxalic acid formulations or application methods does not constitute rotation. Both cited Api-Bioxal labels address changing modes of action between applications. Consult state guidance and local Extension to reconcile these directions before proposing a schedule. [OP5] [OP6] [OR4] [OR5]
 
