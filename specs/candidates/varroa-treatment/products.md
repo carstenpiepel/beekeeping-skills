@@ -1,4 +1,4 @@
-# Api-Bioxal, Apiguard, Apivar, Formic Pro and HopGuard 3
+# Api-Bioxal, Apiguard, Apivar, Formic Pro, HopGuard 3 and Norroa
 
 **Review copy.** Use only with the [decision guide](SKILL.md). Do not recommend use from this draft.
 
@@ -167,6 +167,22 @@ Strips must be wet and can be messy to handle. Unfold and hang them over brood f
 
 Rotate modes of action between courses where possible. The resistance section also calls for a different mode of action between applications. Grouping visits into one course does not resolve that tension. If the applicable directions are unclear, check with local Extension before scheduling repeats. [HG5] [HG6]
 
+## Norroa
+
+These directions cover EPA 94614-4 only (0.31% vadescana, Group 35). Each 500 mL pouch contains 2 g of vadescana. [NR3]
+
+**Why open brood matters.** Bees carry Norroa into brood cells. Reproductive mites encounter it in the brood food, suppressing mite reproduction over several weeks. Favor spring buildup or the period after splitting colonies when food is available and mite levels are low. If a split has only capped brood, wait for open brood before considering Norroa. Assess any urgent need separately. A later window is before mite levels rebound. [NR4] [NR5] [NR7]
+
+**High counts.** Do not rely on Norroa alone for rapid knockdown. Outside spring buildup or post-split timing, the label calls for another miticide if mites are above threshold. Check both labels and evidence for compatibility and timing before proposing any pairing. Keep Formic Pro separate. Rotate modes of action where possible. [NR5] [NRH] [FP]
+
+**Forage and supers.** Rule out heavy nectar flow because incoming nectar can dilute the product. During a dearth, rule out colonies with 10 or more frames of bees across the colony. Adult bees may consume the product before it reaches brood food. HBHC advises waiting out a dearth even for smaller colonies and avoiding application with honey supers on. HBHC lists no temperature restriction. [NR7] [NRH]
+
+**Return visits.** One application uses two 500 mL pouches per brood box, together or staggered. For staggered placement, return in one to three weeks to remove the empty first pouch and place the second. If uptake conflicts with that window, check with the registrant before changing the schedule. Remove empty pouches under either option. The calendar-year limits are two applications and four pouches per brood box. [NR6] [NR7]
+
+**Placement.** Clear burr comb. For top placement, allow at least ½ inch between the frames and inner cover. A spacer is recommended. The bottom board is an alternative if space permits. For in-hive use only, keep the product in its pouch. Once positioned, peel off the sticker to expose the holes and gently squeeze to start flow. [NR6] [NR7]
+
+**Double-deep tip.** Mann Lake recommends placing Norroa between the two brood boxes using a feeder shim. This is retailer guidance. [NRM]
+
 ## Examples
 
 - **Installing a broodless package today.** Ask what the supplier applied, when, and what mite monitoring shows. Rule out spraying the package with Api-Bioxal today because the bees must be held for 72 hours afterward. If monitoring indicates treatment is needed and all other conditions are met, consider an in-hive Api-Bioxal dribble after installation, before brood is capped. [OP5] [OP6]
@@ -222,3 +238,10 @@ Checked 2026-12-14 by Codex. Carsten approved the cited interpretations on 2026-
 [HG5]: https://www3.epa.gov/pesticides/chem_search/ppls/083623-00002-20211202.pdf#page=5 "EPA HopGuard 3, 2021-12-02, p. 5, Application timing, Frames of Bees, Packaged Bees and Resistance Management"
 [HG6]: https://www3.epa.gov/pesticides/chem_search/ppls/083623-00002-20211202.pdf#page=6 "EPA HopGuard 3, 2021-12-02, p. 6, Resistance Management and Restrictions"
 [HGB]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=33 "HBHC, 9th ed., 2026, p. 33, HopGuard 3, Conditions for Use, Advantages, Disadvantages and Consideration"
+[NR3]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=3 "EPA 94614-4, 2026-05-12, PDF p. 3, Active ingredient"
+[NR4]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=4 "EPA 94614-4, 2026-05-12, PDF p. 4, Product Information"
+[NR5]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=5 "EPA 94614-4, 2026-05-12, PDF p. 5, Timing, IPM and resistance"
+[NR6]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=6 "EPA 94614-4, 2026-05-12, PDF p. 6, Rate per application and placement options"
+[NR7]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=7 "EPA 94614-4, 2026-05-12, PDF p. 7, Placement, Remarks and Use Restrictions"
+[NRH]: https://honeybeehealthcoalition.org/wp-content/uploads/2026/08/Tools-for-Varroa-Management-Guide-9th-Edition.pdf#page=36 "HBHC, 9th ed., 2026, p. 36, Norroa"
+[NRM]: https://www.mannlakeltd.com/varroa-mite/norroa/#:~:text=Pro%20tip "Mann Lake, Norroa, Pro tip, checked 2026-12-15"

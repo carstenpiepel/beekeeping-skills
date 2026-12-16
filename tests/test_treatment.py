@@ -46,12 +46,28 @@ class TreatmentTests(unittest.TestCase):
         for detail in ("protective coveralls", "Chemical-resistant gloves", "Protective eyewear"):
             self.assertNotIn(detail, products)
 
+    def test_norroa_decision_and_placement(self):
+        rows = [row.split("|") for row in REVIEW.read_text().splitlines()
+                if re.match(r"^\| N[0-9]+ \|", row)]
+        self.assertEqual({r[1].strip() for r in rows if "· Approved" in r[4]},
+                         {f"N{i}" for i in range(1, 11)})
+        section = PRODUCTS.read_text().split("## Norroa")[1].split("## Examples")[0]
+        for term in ("94614-4", "brood food", "wait for open brood", "heavy nectar flow",
+                     "10 or more frames of bees", "HBHC advises", "honey supers",
+                     "one to three weeks", "four pouches per brood box", "Formic Pro separate"):
+            self.assertIn(term, section)
+        placement, tip = section.split("**Double-deep tip.**")
+        self.assertIn("½ inch", placement)
+        self.assertIn("[NR7]", placement)
+        for term in ("Mann Lake", "feeder shim", "retailer guidance", "[NRM]"):
+            self.assertIn(term, tip)
+
     def test_hopguard_course_and_ventilation(self):
         rows = [row.split("|") for row in REVIEW.read_text().splitlines()
                 if re.match(r"^\| H[0-9]+ \|", row)]
         self.assertEqual({r[1].strip() for r in rows if "· Approved" in r[4]},
                          {f"H{i}" for i in range(1, 11)})
-        section = PRODUCTS.read_text().split("## HopGuard 3")[1].split("## Examples")[0]
+        section = PRODUCTS.read_text().split("## HopGuard 3")[1].split("## Norroa")[0]
         for term in ("61671-5", "83623-2", "above 55°F and below 100°F",
                      "fully open the entrance", "screened bottom board", "rim or spacer",
                      "two strips per brood chamber", "14 days", "day 30", "two weeks apart",
