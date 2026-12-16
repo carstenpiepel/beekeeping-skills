@@ -36,7 +36,7 @@ No specific overlap or sequence with HopGuard 3, Apivar or Apiguard was establis
 
 | ID | Proposed interpretation | Evidence and limits | Human decision |
 | --- | --- | --- | --- |
-| K11 | Norroa suppresses mite reproduction over multiple weeks. It requires open brood and works best when mite levels are still low. Do not rely on it alone for rapid knockdown. | Supported. [EPA, May 12, 2026, pp. 4–5][nor4], Product Information, and [p. 7][nor7], exposure and Remarks. [HBHC, p. 36][norhb], Disadvantages and Considerations. No specific onset or guaranteed duration inferred. | Pending |
+| K11 | Norroa suppresses mite reproduction over multiple weeks. It requires open brood and works best when mite levels are still low. Do not rely on it alone for rapid knockdown. | Supported. [EPA, May 12, 2026, pp. 4–5][nor4], Product Information, and [p. 7][nor7], exposure and Remarks. [HBHC, p. 36][norhb], Disadvantages and Considerations. No specific onset or guaranteed duration inferred. | Carsten · 2026-12-15 · Approved |
 | K12 | Separate urgent control from resistance management. Outside the optimal spring buildup or post-split timing, the label specifies another miticide alongside Norroa if mites are above threshold. Separately, rotate modes of action where possible. | Supported with limits. [EPA, p. 5][nor5], Product Information and Insect Resistance Management, and [p. 7][nor7], rotation. [HBHC, p. 36][norhb] describes a knockdown partner. Neither passage establishes a specific pairing, sequence or interval. Check both labels before considering compatibility. No inference about VarroxSan. | Pending |
 
 [nor4]: https://www3.epa.gov/pesticides/chem_search/ppls/094614-00004-20260512.pdf#page=4
