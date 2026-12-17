@@ -4,6 +4,8 @@ Start with [Honey bee development](honey-bee-development.md) for egg-to-adult ti
 
 ## University programs
 
+Browse the [Guelph video and transcript index](guelph-videos.md) by topic. It covers all 77 public videos checked in December 2026, with 75 direct transcript links and two entries with English captions.
+
 | Program | Where to start | Regional context |
 | --- | --- | --- |
 | [University of Guelph Honey Bee Research Centre](https://hbrc.ca/education/) | [Stages of Bee Growth](https://hbrc.ca/stages-of-bee-growth/) introduces brood development. The [how-to video library](https://hbrc.ca/beekeeping-videos/) covers colony management, working with queens and harvesting. | Guelph, Ontario, Canada. Check local seasons before adopting a schedule. |
